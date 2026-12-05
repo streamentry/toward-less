@@ -5,7 +5,7 @@ lang: pt
 slug: se-rsa-for-quebrado
 translationKey: when-rsa-breaks-2026
 pubDatetime: 2026-12-02T09:04:00+07:00
-draft: true
+draft: false
 featured: false
 tags: [technology]
 ---
