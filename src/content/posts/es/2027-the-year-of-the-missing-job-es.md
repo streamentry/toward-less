@@ -2,7 +2,7 @@
 title: "2027: ¿el año de los empleos que nunca aparecen?"
 description: "La primera gran ola de sustitución laboral por IA podría manifestarse como oportunidades que nunca surgen: menos puestos para recién graduados, menos reemplazos y empresas que crecen sin contratar. 2027 es un posible punto de inflexión, no una predicción inevitable de desempleo."
 lang: es
-slug: 2027-the-year-of-the-missing-job-es
+slug: the-year-of-the-missing-job-2027-es
 translationKey: 2027-the-year-of-the-missing-job-2026
 pubDatetime: 2026-12-07T19:26:00+07:00
 draft: false

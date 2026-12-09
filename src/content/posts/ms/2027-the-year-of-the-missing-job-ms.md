@@ -2,7 +2,7 @@
 title: "2027: Tahun Pekerjaan yang Tidak Pernah Wujud?"
 description: "Gelombang besar pertama penggantian kerja kolar putih oleh AI mungkin kelihatan sebagai peluang yang tidak muncul: kurang jawatan graduan, kurang pengganti pekerja yang keluar dan syarikat berkembang tanpa mengambil pekerja. 2027 ialah titik perubahan yang mungkin, bukan ramalan pengangguran yang pasti."
 lang: ms
-slug: 2027-the-year-of-the-missing-job-ms
+slug: the-year-of-the-missing-job-2027-ms
 translationKey: 2027-the-year-of-the-missing-job-2026
 pubDatetime: 2026-12-07T19:26:00+07:00
 draft: false

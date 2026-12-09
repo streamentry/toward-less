@@ -2,7 +2,7 @@
 title: "2027: o ano dos empregos que não chegam a existir?"
 description: "A primeira grande onda de substituição do trabalho intelectual pela IA pode aparecer como oportunidades ausentes: menos vagas para recém-formados, menos reposições e empresas crescendo sem contratar. 2027 é um possível ponto de inflexão, não uma previsão de desemprego inevitável."
 lang: pt
-slug: 2027-the-year-of-the-missing-job-pt
+slug: the-year-of-the-missing-job-2027-pt
 translationKey: 2027-the-year-of-the-missing-job-2026
 pubDatetime: 2026-12-07T19:26:00+07:00
 draft: false

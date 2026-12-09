@@ -2,7 +2,7 @@
 title: "2027：消失在招聘之前的岗位？"
 description: "AI对脑力劳动的首轮重大替代可能表现为从未出现的机会：毕业生岗位减少、离职者不再得到补充，企业增长却不增员。2027年是可能的转折点，而非失业必然到来的预言。"
 lang: zh
-slug: 2027-the-year-of-the-missing-job-zh
+slug: the-year-of-the-missing-job-2027-zh
 translationKey: 2027-the-year-of-the-missing-job-2026
 pubDatetime: 2026-12-07T19:26:00+07:00
 draft: false
