@@ -2,7 +2,7 @@
 title: "2027: ان ملازمتوں کا سال جو کبھی پیدا نہیں ہوں گی؟"
 description: "AI کے ذریعے دفتری کام کی پہلی بڑی تبدیلی شاید ان مواقع میں نظر آئے جو کبھی وجود میں نہ آئیں: نئے فارغ التحصیل افراد کے کم عہدے، جانے والوں کی کم جگہ پُری اور بھرتی کے بغیر بڑھتی کمپنیاں۔ 2027 ممکنہ موڑ ہے، ناگزیر بے روزگاری کی پیش گوئی نہیں۔"
 lang: ur
-slug: 2027-the-year-of-the-missing-job-ur
+slug: the-year-of-the-missing-job-2027-ur
 translationKey: 2027-the-year-of-the-missing-job-2026
 pubDatetime: 2026-12-07T19:26:00+07:00
 draft: false

@@ -2,7 +2,7 @@
 title: "2027년: 생겨나지 않는 일자리의 해?"
 description: "AI에 의한 첫 대규모 사무직 대체는 사라진 기회로 나타날 수 있다. 줄어드는 신입 채용, 퇴직자의 미충원, 인력을 늘리지 않고 성장하는 기업이다. 2027년은 가능한 전환점이지 필연적 실업의 예언은 아니다."
 lang: ko
-slug: 2027-the-year-of-the-missing-job-ko
+slug: the-year-of-the-missing-job-2027-ko
 translationKey: 2027-the-year-of-the-missing-job-2026
 pubDatetime: 2026-12-07T19:26:00+07:00
 draft: false
