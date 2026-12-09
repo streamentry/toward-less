@@ -2,7 +2,7 @@
 title: "2027年：生まれなかった仕事の年になるのか"
 description: "AIによる最初の大きなホワイトカラー雇用の代替は、存在しない機会として現れるかもしれない。新卒採用の減少、退職者の補充停止、人を増やさず成長する企業だ。2027年は転換点の可能性であり、失業が必然という予言ではない。"
 lang: ja
-slug: 2027-the-year-of-the-missing-job-ja
+slug: the-year-of-the-missing-job-2027-ja
 translationKey: 2027-the-year-of-the-missing-job-2026
 pubDatetime: 2026-12-07T19:26:00+07:00
 draft: false

@@ -2,7 +2,7 @@
 title: "2027 : l’année des emplois qui ne verront jamais le jour ?"
 description: "La première vague importante de substitution du travail intellectuel par l’IA pourrait se manifester par des occasions absentes : moins de postes pour les diplômés, moins de remplacements et des entreprises qui croissent sans recruter. 2027 est un tournant possible, non une prédiction de chômage inévitable."
 lang: fr
-slug: 2027-the-year-of-the-missing-job-fr
+slug: the-year-of-the-missing-job-2027-fr
 translationKey: 2027-the-year-of-the-missing-job-2026
 pubDatetime: 2026-12-07T19:26:00+07:00
 draft: false

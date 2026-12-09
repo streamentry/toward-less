@@ -2,7 +2,7 @@
 title: "2027: उन नौकरियों का वर्ष जो कभी पैदा नहीं होंगी?"
 description: "AI से कार्यालयी काम के बड़े विस्थापन की पहली लहर शायद उन अवसरों में दिखे जो कभी आए ही नहीं: नए स्नातकों के कम पद, जाने वालों की कम भरपाई और बिना भर्ती के बढ़ती कंपनियाँ। 2027 एक संभावित मोड़ है, अपरिहार्य बेरोजगारी की भविष्यवाणी नहीं।"
 lang: hi
-slug: 2027-the-year-of-the-missing-job-hi
+slug: the-year-of-the-missing-job-2027-hi
 translationKey: 2027-the-year-of-the-missing-job-2026
 pubDatetime: 2026-12-07T19:26:00+07:00
 draft: false

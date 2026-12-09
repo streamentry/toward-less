@@ -41,6 +41,8 @@ for path in sorted(ROOT.rglob("*")):
     lang = fields["lang"]
     key = fields["translationKey"]
     slug = fields["slug"]
+    if not re.fullmatch(r"[a-z][a-z0-9-]*", slug):
+        errors.append(f"{path}: invalid slug {slug!r}; use lowercase ASCII starting with a letter")
     if lang not in LANGS or path.parent.name != lang:
         errors.append(f"{path}: invalid language/directory {lang}")
     if lang in groups[key]:
