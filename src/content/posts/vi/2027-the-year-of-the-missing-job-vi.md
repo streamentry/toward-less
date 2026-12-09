@@ -2,7 +2,7 @@
 title: "2027: Năm của những việc làm không xuất hiện?"
 description: "Làn sóng thay thế lao động trí óc đáng kể đầu tiên do AI có thể biểu hiện qua những cơ hội không bao giờ xuất hiện: ít vị trí cho người mới tốt nghiệp, ít tuyển người thay thế và doanh nghiệp tăng trưởng mà không tăng nhân sự. Năm 2027 là một điểm ngoặt khả dĩ, không phải dự báo thất nghiệp tất yếu."
 lang: vi
-slug: 2027-the-year-of-the-missing-job-vi
+slug: the-year-of-the-missing-job-2027-vi
 translationKey: 2027-the-year-of-the-missing-job-2026
 pubDatetime: 2026-12-07T19:26:00+07:00
 draft: false

@@ -97,7 +97,7 @@ Re-measure every pair in every theme whenever a token changes. There is delibera
 
 ## Typography
 
-**Typefaces.** Noto Serif (variable, roman and italic) for reading and headings; Be Vietnam Pro (400/500/600) for the interface; the system monospace stack (`ui-monospace`, SF Mono, Menlo, Consolas) for code. Be Vietnam Pro is kept over the platform system font on purpose: it was drawn for Vietnamese and gives the site a voice of its own, while sharing San Francisco's neutral, open proportions. Per-script families (Noto Serif/Sans CJK, Devanagari, Bengali, Thai, Naskh, Nastaliq) take over through `html[lang]` overrides, with Apple platform fonts (Hiragino, Apple SD Gothic Neo, Kohinoor, Thonburi, Geeza Pro) as fallbacks.
+**Typefaces.** Noto Serif Variable (roman and italic) for reading and headings; Be Vietnam Pro (400/500/600) for the interface; the system monospace stack (`ui-monospace`, SF Mono, Menlo, Consolas) for code. Be Vietnam Pro is kept over the platform system font on purpose: it was drawn for Vietnamese and gives the site a voice of its own, while sharing San Francisco's neutral, open proportions. Per-script families (Noto Serif/Sans CJK, Devanagari, Bengali, Thai, Naskh, Nastaliq) take over through `html[lang]` overrides, with Apple platform fonts (Hiragino, Apple SD Gothic Neo, Kohinoor, Thonburi, Geeza Pro) as fallbacks.
 
 **Type ramp.** Named after Apple's text styles and set in `rem`, so the browser's text-size setting works like Dynamic Type. Nothing is smaller than 12px.
 
@@ -189,7 +189,7 @@ Verify desktop and 320/390px widths across the 18 locales, all three themes, rep
 
 ## Performance
 
-- Two web font families (Noto Serif variable, Be Vietnam Pro), WOFF2, self-hosted at build, subset to Latin, Latin Extended, Vietnamese, and Cyrillic. Other scripts use local fonts.
+- Two web font families (Noto Serif Variable, Be Vietnam Pro), self-hosted from integrity-pinned Fontsource npm packages; Unicode ranges load only needed subsets. Other scripts use local fonts. The production build makes no Google Fonts requests. License notices are in `public/licenses/`.
 - One stylesheet, split by surface in source (`src/styles/*.css`) and bundled at build; about 30KB uncompressed.
 - `content-visibility: auto` on entries; no layout-affecting animation; no image is required to render any page.
 - Core Web Vitals targets: LCP < 2.5s, INP < 200ms, CLS < 0.1.

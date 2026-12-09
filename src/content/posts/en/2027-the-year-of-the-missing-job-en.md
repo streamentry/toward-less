@@ -2,7 +2,7 @@
 title: "2027: The Year of the Missing Job?"
 description: "The first substantial wave of AI-driven white-collar displacement may appear as opportunities that never materialize: fewer graduate positions, fewer replacements for departing employees and companies growing without adding staff. 2027 is a plausible turning point, not a prediction of inevitable unemployment."
 lang: en
-slug: 2027-the-year-of-the-missing-job-en
+slug: the-year-of-the-missing-job-2027-en
 translationKey: 2027-the-year-of-the-missing-job-2026
 pubDatetime: 2026-12-07T19:26:00+07:00
 draft: false

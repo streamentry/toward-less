@@ -2,7 +2,7 @@
 title: "2027: Tahun Pekerjaan yang Tidak Pernah Tercipta?"
 description: "Gelombang besar pertama penggantian pekerjaan kerah putih oleh AI mungkin terlihat sebagai peluang yang tidak muncul: lebih sedikit posisi lulusan baru, pengganti pegawai yang keluar dan perusahaan yang tumbuh tanpa merekrut. 2027 adalah kemungkinan titik balik, bukan ramalan pengangguran yang pasti."
 lang: id
-slug: 2027-the-year-of-the-missing-job-id
+slug: the-year-of-the-missing-job-2027-id
 translationKey: 2027-the-year-of-the-missing-job-2026
 pubDatetime: 2026-12-07T19:26:00+07:00
 draft: false

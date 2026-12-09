@@ -2,7 +2,7 @@
 title: "2027: عام الوظائف التي لن تظهر؟"
 description: "قد تتجلى أول موجة كبيرة من إحلال الذكاء الاصطناعي محل العمل المكتبي في فرص لا تتحقق: وظائف أقل للخريجين، وتعويض أقل للمغادرين، وشركات تنمو دون توظيف. عام 2027 نقطة تحول محتملة، وليس تنبؤًا ببطالة حتمية."
 lang: ar
-slug: 2027-the-year-of-the-missing-job-ar
+slug: the-year-of-the-missing-job-2027-ar
 translationKey: 2027-the-year-of-the-missing-job-2026
 pubDatetime: 2026-12-07T19:26:00+07:00
 draft: false
