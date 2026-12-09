@@ -79,6 +79,8 @@
   --weight-regular: 400;
   --weight-medium: 500;
   --weight-bold: 600; /* Bold is 600, never 700. */
+  --font-reading: "Noto Serif Variable", Georgia, serif;
+  --font-interface: "Be Vietnam Pro", system-ui, sans-serif;
   --ui: var(--font-interface, system-ui), system-ui, sans-serif;
   --reading: var(--font-reading, Georgia), Georgia, serif;
   --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
@@ -221,7 +223,7 @@ html[lang="fa"] {
   --font-interface: "Noto Sans Arabic", "Vazirmatn", sans-serif;
 }
 html[lang="ru"] {
-  --font-reading: "Noto Serif", "Georgia", serif;
+  --font-reading: "Noto Serif Variable", Georgia, serif;
   --font-interface: "Be Vietnam Pro", system-ui, sans-serif;
 }
 

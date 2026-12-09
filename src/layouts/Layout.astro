@@ -1,5 +1,10 @@
 ---
-import { Font } from "astro:assets";
+// Bundle local, lockfile-pinned font assets; builds must not contact Google Fonts.
+import "@fontsource-variable/noto-serif/wght.css";
+import "@fontsource-variable/noto-serif/wght-italic.css";
+import "@fontsource/be-vietnam-pro/400.css";
+import "@fontsource/be-vietnam-pro/500.css";
+import "@fontsource/be-vietnam-pro/600.css";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import { ui, languages, languageTags, isRtl, localePath, withBase, type Lang } from "../i18n";
@@ -105,8 +110,6 @@ const ogImage = absolute(withBase("og.png"));
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#f7f5ef" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#171c19" media="(prefers-color-scheme: dark)" />
-    <Font cssVariable="--font-reading" />
-    <Font cssVariable="--font-interface" />
     <script is:inline>
       (() => {
         let preference = "auto";

@@ -5,6 +5,11 @@ import { join } from "node:path";
 import { spawnSync } from "node:child_process";
 import assert from "node:assert/strict";
 
+// Validate the entire source collection before adding the single-language fixture.
+const preflight = spawnSync("python3", ["scripts/verify_translations.py"], { stdio: "inherit" });
+if (preflight.error) throw preflight.error;
+assert.equal(preflight.status, 0, "Article metadata or translation coverage validation failed");
+
 const fixture = "src/content/posts/en/qa-mdx-smoke.mdx";
 assert(!existsSync(fixture), `Refusing to overwrite ${fixture}`);
 // Astro moves prerendered assets with rename(), so output must share the
