@@ -17,14 +17,16 @@ export const GET: APIRoute = async ({ site }) => {
   const urls = posts.map((post) => {
     const location = new URL(postPath(post), site!).href;
     const lastmod = (post.data.modDatetime ?? post.data.pubDatetime).toISOString();
-    const alternates = (translations.get(post.data.translationKey) ?? [])
+    const group = translations.get(post.data.translationKey) ?? [];
+    const english = group.find((translation) => translation.data.lang === "en");
+    const alternates = group
       .map(
         (translation) =>
           `    <xhtml:link rel="alternate" hreflang="${languageTags[translation.data.lang]}" href="${xmlEscape(new URL(postPath(translation), site!).href)}" />`,
       )
       .join("\n");
 
-    return `  <url>\n    <loc>${xmlEscape(location)}</loc>\n    <lastmod>${lastmod}</lastmod>\n${alternates}\n  </url>`;
+    return `  <url>\n    <loc>${xmlEscape(location)}</loc>\n    <lastmod>${lastmod}</lastmod>\n${alternates}${english ? `\n    <xhtml:link rel="alternate" hreflang="x-default" href="${xmlEscape(new URL(postPath(english), site!).href)}" />` : ""}\n  </url>`;
   });
 
   return new Response(

@@ -22,7 +22,11 @@ export default defineConfig({
   integrations: [
     mdx(),
     sitemap({
-      filter: (page) => !/(?:search|style-guide|404)(?:\/|\.html)?$/.test(new URL(page).pathname),
+      filter: (page) => {
+        const path = new URL(page).pathname;
+        const root = config.base.replace(/\/$/, "") + "/";
+        return path !== root && !/(?:search|style-guide|404)(?:\/|\.html)?$/.test(path);
+      },
     }),
   ],
   i18n: {

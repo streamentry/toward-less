@@ -10,7 +10,13 @@ const posts = await getPosts(lang);
 const tags = [...new Set(posts.flatMap((post) => post.data.tags))].sort();
 ---
 
-<Layout lang={lang} title={ui[lang].topicsTitle} path="tags/" section="posts">
+<Layout
+  lang={lang}
+  title={ui[lang].topicsTitle}
+  description={`${ui[lang].topicsTitle}: ${tags.map((tag) => tagLabel(tag, lang)).join(" · ")}. ${ui[lang].intro}`}
+  path="tags/"
+  section="posts"
+>
   <header class="page-heading"><h1>{ui[lang].topicsTitle}</h1></header>
   <ul class="topic-list">
     {

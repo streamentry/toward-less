@@ -34,7 +34,7 @@ const alternates = (
 <Layout
   lang={lang}
   title={page.currentPage === 1 ? t.articles : `${t.articles} · ${page.currentPage}`}
-  description={t.archiveDescription}
+  description={`${t.archiveDescription} ${t.intro}${page.currentPage > 1 ? ` ${t.page} ${page.currentPage}.` : ""}`}
   path={path}
   section="posts"
   alternates={alternates}

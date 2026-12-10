@@ -33,3 +33,7 @@ Never invent first-person memories, personal experiences, family details, spirit
 **Full translations mean full translations.** Preserve each article's substantive claims, examples, uncertainty, sources, and conclusion in all requested languages. An abridged adaptation must be labeled as such. Keep the same translationKey and globally unique slugs. AI translation is not native-speaker review; do not claim otherwise. Missing languages are tracked honestly rather than replaced with thin summaries.
 
 When the user explicitly requests publication, produce and check the complete 18-language set before committing it as published. Do not default posts to draft mode. Content requiring human review may be kept as a draft with that limitation made explicit.
+
+## SEO / GEO release discipline
+
+Read `docs/SEO_GEO.md`. Prioritize original, helpful, evidence-backed writing, stable indexable URLs, localized metadata, accurate provenance, meaningful updates, and actual deployment verification. Never add fabricated author profiles, citations, structured data, keyword stuffing or AI-only content to influence search. Run the SEO regression gate as part of `pnpm verify` and inspect live pages after a successful deployment. Do not claim ranking, indexing, or AI-citation improvements without measured data.

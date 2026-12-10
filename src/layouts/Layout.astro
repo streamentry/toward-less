@@ -72,7 +72,7 @@ const ogImage = absolute(withBase("og.png"));
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <meta name="author" content={author} />
-    {noindex && <meta name="robots" content="noindex,follow" />}
+    <meta name="robots" content={noindex ? "noindex,follow" : "index,follow,max-image-preview:large"} />
     <link rel="canonical" href={canonical} />
     {
       !noindex &&
@@ -81,11 +81,11 @@ const ogImage = absolute(withBase("og.png"));
         ))
     }
     {
-      !noindex && (
+      !noindex && alternates.some((item) => item.lang === "en") && (
         <link
           rel="alternate"
           hreflang="x-default"
-          href={absolute(alternates.find((item) => item.lang === "en")?.href ?? Astro.url.pathname)}
+          href={absolute(alternates.find((item) => item.lang === "en")!.href)}
         />
       )
     }
@@ -108,6 +108,10 @@ const ogImage = absolute(withBase("og.png"));
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Toward Less — Less clinging. Clearer seeing." />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content="Toward Less — Less clinging. Clearer seeing." />
     <meta name="theme-color" content="#f7f5ef" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#171c19" media="(prefers-color-scheme: dark)" />
     <script is:inline>
