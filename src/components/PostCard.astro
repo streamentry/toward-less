@@ -1,6 +1,7 @@
 ---
 import { postPath, dateLabel, readingMinutes, entryNumbers, type Post } from "../lib/posts";
-import { ui, localePath, tagLabel } from "../i18n";
+import { ui } from "../i18n";
+import { topicsFor, topicLabel, topicPath } from "../lib/topics";
 const { post } = Astro.props as { post: Post };
 const { lang } = post.data;
 const number = (await entryNumbers(lang)).get(post.id);
@@ -25,8 +26,8 @@ const number = (await entryNumbers(lang)).get(post.id);
     <p class="entry-dek">{post.data.description}</p>
     <div class="tags">
       {
-        post.data.tags.map((tag) => (
-          <a href={localePath(lang, `tags/${tag}/`)}>{tagLabel(tag, lang)}</a>
+        topicsFor(post).slice(0, 3).map((id) => (
+          <a href={topicPath(lang, id)}>{topicLabel(lang, id)}</a>
         ))
       }
     </div>

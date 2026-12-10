@@ -17,7 +17,9 @@ const tags = [...new Set(posts.flatMap((post) => post.data.tags))].sort();
   path="tags/"
   section="posts"
 >
-  <header class="page-heading"><h1>{ui[lang].topicsTitle}</h1></header>
+  <header class="page-heading"><h1>{ui[lang].topicsTitle}</h1>
+    <p><a href={localePath(lang, "topics/")}>{ui[lang].allArticles} · {ui[lang].topicsTitle}</a></p>
+  </header>
   <ul class="topic-list">
     {
       tags.map((tag) => (

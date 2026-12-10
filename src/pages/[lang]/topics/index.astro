@@ -1,0 +1,32 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import { getPosts } from "../../../lib/posts";
+import { languages, ui, localePath, tagLabel, type Lang } from "../../../i18n";
+import { categories, taxonomy, topicGroups, topicLabel, topicIntro, topicPath, topicIds } from "../../../lib/topics";
+export function getStaticPaths() {
+  return languages.map((lang) => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as Lang;
+const groups = topicGroups(await getPosts(lang));
+const t = ui[lang];
+---
+<Layout lang={lang} title={t.topicsTitle} description={`${t.topicsTitle} — ${t.intro}`} path="topics/" section="posts">
+  <header class="page-heading">
+    <h1>{t.topicsTitle}</h1>
+    <p>{t.intro}</p>
+  </header>
+  {categories.map((category) => (
+    <section class="topic-group">
+      <h2>{tagLabel(category, lang)}</h2>
+      <ul class="topic-list semantic-topic-list">
+        {topicIds.filter((id) => taxonomy[id].category === category && groups.has(id)).map((id) => (
+          <li>
+            <a href={topicPath(lang, id)}>{topicLabel(lang, id)} <span>({groups.get(id)!.length})</span></a>
+            <p>{topicIntro(lang, id)}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+  <p><a href={localePath(lang, "tags/")}>{t.allArticles} · {Object.values(t.topics).join(" / ")}</a></p>
+</Layout>

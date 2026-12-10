@@ -29,6 +29,7 @@ const lastPage = Math.ceil(posts.length / PAGE_SIZE);
     <p class="intro">{t.intro}</p>
     <p class="byline">{t.by} <a href={localePath(lang, "about/")}>{AUTHOR}</a></p>
     <div class="subject-line">{Object.values(t.topics).map((topic) => <span>{topic}</span>)}</div>
+    <p><a href={localePath(lang, "topics/")}>{t.topicsTitle} <span aria-hidden="true">↗</span></a></p>
   </header>
   <section aria-labelledby="recent-heading">
     <div class="section-heading">

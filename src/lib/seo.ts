@@ -1,6 +1,7 @@
 import { AUTHOR } from "../site";
 import { localePath, withBase, type Lang } from "../i18n";
 import type { Post } from "./posts";
+import { topicsFor, type TopicId } from "./topics";
 
 /** Stable public identities, independent of the selected language. */
 export function ownerEntity(site: URL | undefined) {
@@ -13,27 +14,27 @@ export function websiteEntity(site: URL | undefined) {
   return { "@type": "WebSite", "@id": url + "#website", name: "Toward Less", url };
 }
 
-/** Recommendations use existing topic assignments and title terms, not generated claims. */
+/** Favor shared specific topics, with rarer topics carrying more weight. */
 export function relatedPosts(post: Post, all: Post[], limit = 3): Post[] {
-  const terms = (title: string) => new Set(
-    title.normalize("NFKC").toLocaleLowerCase(post.data.lang)
-      .split(/[^\p{L}\p{N}]+/u).filter((term) => term.length >= 3),
-  );
-  const titleTerms = terms(post.data.title);
-  const tags = new Set(post.data.tags);
-  return all
-    .filter((item) => item.id !== post.id && item.data.lang === post.data.lang)
-    .map((item) => ({
-      item,
-      sharedTags: item.data.tags.filter((tag) => tags.has(tag)).length,
-      sharedTerms: [...terms(item.data.title)].filter((term) => titleTerms.has(term)).length,
-    }))
-    .filter((row) => row.sharedTags > 0)
-    .sort((a, b) => b.sharedTags - a.sharedTags || b.sharedTerms - a.sharedTerms ||
+  const local = all.filter((item) => item.data.lang === post.data.lang && item.id !== post.id);
+  const current = topicsFor(post);
+  const counts = new Map<TopicId, number>();
+  const candidates = local.map((item) => {
+    const topics = topicsFor(item);
+    for (const id of topics) counts.set(id, (counts.get(id) ?? 0) + 1);
+    return { item, topics };
+  });
+  return candidates.map(({ item, topics }) => {
+    const overlap = topics.filter((id) => current.includes(id));
+    const score = overlap.reduce((sum, id) =>
+      sum + (id === current[0] || id === topics[0] ? 2 : 1) / Math.sqrt(counts.get(id) ?? 1), 0);
+    return { item, score };
+  })
+    .filter(({ score }) => score > 0)
+    .sort((a, b) => b.score - a.score ||
       b.item.data.pubDatetime.getTime() - a.item.data.pubDatetime.getTime() ||
       a.item.id.localeCompare(b.item.id))
-    .slice(0, limit)
-    .map((row) => row.item);
+    .slice(0, limit).map(({ item }) => item);
 }
 
 export const seoCopy: Record<Lang, readonly [string, string]> = {

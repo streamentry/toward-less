@@ -13,6 +13,7 @@ import {
 import { ui, languageTags, localePath, tagLabel, type Lang } from "../../../i18n";
 import { AUTHOR } from "../../../site";
 import { ownerEntity, websiteEntity, relatedPosts, seoCopy } from "../../../lib/seo";
+import { topicsFor, topicLabel, topicPath } from "../../../lib/topics";
 interface Alternate {
   lang: Lang;
   href: string;
@@ -32,6 +33,7 @@ const number = (await entryNumbers(lang)).get(post.id);
 const toc = headings.filter((heading) => heading.depth === 2).slice(0, 12);
 const allPosts = await getPosts();
 const related = relatedPosts(post, allPosts);
+const topics = topicsFor(post);
 const alternates: Alternate[] = allPosts
   .filter((item) => item.data.translationKey === post.data.translationKey)
   .map((item) => ({ lang: item.data.lang, href: postPath(item) }));
@@ -60,6 +62,12 @@ const structuredData = {
     : { "@type": post.data.authorType, name: post.data.author },
   publisher: owner,
   ...(post.data.tags.length ? { articleSection: post.data.tags.map((tag) => tagLabel(tag, lang)) } : {}),
+  keywords: topics.map((id) => topicLabel(lang, id)),
+  about: topics.map((id) => ({
+    "@type": "Thing",
+    name: topicLabel(lang, id),
+    url: new URL(topicPath(lang, id), Astro.site).href,
+  })),
   ...(post.data.sourceURL ? { isBasedOn: post.data.sourceURL } : {}),
   mainEntityOfPage: { "@type": "WebPage", "@id": canonical },
 };
@@ -88,8 +96,8 @@ const structuredData = {
     <header class="article-header">
       <div class="tags" data-pagefind-ignore>
         {
-          post.data.tags.map((tag) => (
-            <a href={localePath(lang, `tags/${tag}/`)}>{tagLabel(tag, lang)}</a>
+          topics.map((id) => (
+            <a href={topicPath(lang, id)} data-topic={id}>{topicLabel(lang, id)}</a>
           ))
         }
       </div>

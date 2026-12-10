@@ -28,6 +28,7 @@ translationKey: qa-mdx-smoke
 pubDatetime: 2020-01-01T00:00:00+07:00
 draft: false
 tags: [technology]
+topics: [software-engineering, open-source]
 ---
 
 import Mark from "../../../components/Mark.astro";

@@ -6,6 +6,7 @@ from collections import defaultdict
 from pathlib import Path
 import re
 import sys
+import json
 
 ROOT = Path("src/content/posts")
 LANGS = {
@@ -17,6 +18,23 @@ ARCHIVE = {
     "time-with-kids-before-age-12-2022": ("Ginny Yurich", "Person", "https://www.1000hoursoutside.com/blog/time-with-kids-before-age-12"),
 }
 errors = []
+TAXONOMY = json.loads(Path("src/data/topics.json").read_text(encoding="utf-8"))
+BACKFILL = json.loads(Path("src/data/topic-backfill.json").read_text(encoding="utf-8"))
+for topic, data in TAXONOMY.items():
+    if not re.fullmatch(r"[a-z][a-z0-9-]*", topic) or data.get("category") not in {"technology", "life", "practice"}:
+        errors.append(f"Invalid topic: {topic}")
+    copy = data.get("copy", {})
+    if set(copy) != LANGS or any(not entry.get("label", "").strip() or not entry.get("intro", "").strip() for entry in copy.values()):
+        errors.append(f"{topic}: incomplete localized labels or descriptions")
+def validate_topics(ids, context):
+    if not isinstance(ids, list) or not 2 <= len(ids) <= 5 or any(not isinstance(x, str) or x not in TAXONOMY for x in ids) or len(set(ids)) != len(ids):
+        errors.append(f"{context}: expected 2–5 unique controlled semantic topic IDs")
+def parse_topics(raw):
+    # The editorial frontmatter convention is a one-line YAML flow list.
+    if not re.fullmatch(r"\[\s*[a-z0-9-]+(?:\s*,\s*[a-z0-9-]+)*\s*\]", raw):
+        return []
+    return [part.strip() for part in raw[1:-1].split(",")]
+
 groups = defaultdict(dict)
 slugs = {}
 
@@ -131,11 +149,40 @@ for path in sorted(ROOT.rglob("*")):
         if len(re.findall(r"(?m)^>\s+", body)) < 2:
             errors.append(f"{path}: missing archive and disputed-number disclaimers")
 
+legacy_by_key = {}
+english_anchors = {entries["en"][0].name: key for key, entries in groups.items() if "en" in entries}
+for filename, ids in BACKFILL.items():
+    validate_topics(ids, filename)
+    if filename not in english_anchors:
+        errors.append(f"Historical topic anchor missing: {filename}")
+        continue
+    key = english_anchors[filename]
+    if key in legacy_by_key:
+        errors.append(f"Duplicate historical topic key: {key}")
+    legacy_by_key[key] = ids
+
 published_groups = 0
+topic_editions = 0
 for key, entries in sorted(groups.items()):
     if not any(data[3] for data in entries.values()):
         continue
     published_groups += 1
+    declared = [data[1].get("topics") for data in entries.values() if data[3]]
+    expected = legacy_by_key.get(key)
+    if any(raw is not None for raw in declared):
+        if any(raw is None for raw in declared):
+            errors.append(f"{key}: declare topics consistently across all published translations")
+        explicit = [parse_topics(raw) for raw in declared if raw is not None]
+        for ids in explicit:
+            validate_topics(ids, key)
+        if explicit and any(ids != explicit[0] for ids in explicit):
+            errors.append(f"{key}: topic IDs and primary-topic order differ between translations")
+        expected = explicit[0] if explicit else None
+    if expected is None:
+        errors.append(f"{key}: missing topics; new articles must declare the same topics in all 18 editions")
+    else:
+        validate_topics(expected, key)
+        topic_editions += len(declared)
     published_languages = {lang for lang, data in entries.items() if data[3]}
     missing = LANGS - published_languages
     if missing:
@@ -146,5 +193,6 @@ if errors:
 print(
     f"PASS: {published_groups} published translation groups across {len(LANGS)} languages "
     f"({len(slugs)} published post slugs); {sum(len(x) for x in groups.values()) - len(slugs)} drafts. "
+    f"{topic_editions} published editions have semantic topic assignments. "
     "This verifies coverage and structure, not linguistic quality."
 )

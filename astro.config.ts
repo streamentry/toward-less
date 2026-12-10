@@ -25,7 +25,7 @@ export default defineConfig({
       filter: (page) => {
         const path = new URL(page).pathname;
         const root = config.base.replace(/\/$/, "") + "/";
-        return path !== root && !/(?:search|style-guide|404)(?:\/|\.html)?$/.test(path);
+        return path !== root && !/\/topics\/[^/]+\/$/.test(path) && !/(?:search|style-guide|404)(?:\/|\.html)?$/.test(path);
       },
     }),
   ],

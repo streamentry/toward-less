@@ -286,3 +286,19 @@ html[dir="rtl"] .reading-progress {
 }
 .related-reading li { margin-block: var(--space-2); }
 .related-reading a { overflow-wrap: anywhere; }
+
+/* Semantic topic directory and reading collections. */
+.topic-group { margin-block: var(--space-8); }
+.topic-group h2 { font-size: var(--type-subhead); margin-block: 0 var(--space-3); }
+.semantic-topic-list, .semantic-article-list { padding: 0; list-style: none; }
+.semantic-topic-list li, .semantic-article-list li {
+  padding-block: var(--space-3);
+  border-block-end: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.semantic-topic-list p, .semantic-article-list p {
+  color: var(--muted);
+  font-size: var(--type-footnote);
+  margin-block: var(--space-1) 0;
+}
+.semantic-article-list a { color: var(--ink); }

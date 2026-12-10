@@ -1,0 +1,73 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import { getPosts, postPath, type Post } from "../../../lib/posts";
+import { languages, languageTags, ui, localePath, tagLabel, type Lang } from "../../../i18n";
+import {
+  taxonomy, topicGroups, topicsFor, topicPath, topicLabel, topicIntro, adjacentTopics,
+  topicCopy, MIN_INDEXABLE_ARTICLES, type TopicId,
+} from "../../../lib/topics";
+export async function getStaticPaths() {
+  const all = await getPosts();
+  const byLang = new Map(languages.map((lang) => [lang, topicGroups(all.filter((p) => p.data.lang === lang))]));
+  return languages.flatMap((lang) => [...byLang.get(lang)!.entries()].map(([topic, posts]) => ({
+    params: { lang, topic },
+    props: { posts, alternates: languages.filter((other) =>
+      (byLang.get(other)!.get(topic)?.length ?? 0) >= MIN_INDEXABLE_ARTICLES,
+    ).map((other) => ({ lang: other, href: topicPath(other, topic) })) },
+  })));
+}
+const lang = Astro.params.lang as Lang;
+const topic = Astro.params.topic as TopicId;
+const { posts, alternates } = Astro.props as { posts: Post[]; alternates: { lang: Lang; href: string }[] };
+const t = ui[lang];
+const label = topicLabel(lang, topic);
+const intro = topicIntro(lang, topic);
+const indexable = posts.length >= MIN_INDEXABLE_ARTICLES;
+const start = [...posts].sort((a, b) => Number(topicsFor(b)[0] === topic) - Number(topicsFor(a)[0] === topic)).slice(0, Math.min(3, posts.length));
+const startIds = new Set(start.map((p) => p.id));
+const rest = posts.filter((p) => !startIds.has(p.id));
+const related = adjacentTopics(topic, posts);
+const canonical = new URL(topicPath(lang, topic), Astro.site).href;
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": canonical,
+  url: canonical,
+  name: label,
+  description: intro,
+  inLanguage: languageTags[lang],
+  about: { "@type": "Thing", name: label },
+  mainEntity: {
+    "@type": "ItemList",
+    itemListElement: [...start, ...rest].map((post, i) => ({
+      "@type": "ListItem", position: i + 1, url: new URL(postPath(post), Astro.site).href, name: post.data.title,
+    })),
+  },
+};
+---
+<Layout lang={lang} title={label} description={intro} path={`topics/${topic}/`} section="posts" alternates={alternates} noindex={!indexable}>
+  {indexable && <Fragment slot="head"><script type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, "\\u003c")} /></Fragment>}
+  <header class="page-heading">
+    <p class="label"><a href={localePath(lang, "topics/")}>{t.topicsTitle}</a> · {tagLabel(taxonomy[topic].category, lang)}</p>
+    <h1>{label}</h1>
+    <p>{intro}</p>
+  </header>
+  <section class="topic-group">
+    <h2>{topicCopy[lang][0]}</h2>
+    <ul class="semantic-article-list">
+      {start.map((post) => <li><a href={postPath(post)} data-topic-article>{post.data.title}</a><p>{post.data.description}</p></li>)}
+    </ul>
+  </section>
+  {rest.length > 0 && <section class="topic-group">
+    <h2>{t.allArticles}</h2>
+    <ul class="semantic-article-list">
+      {rest.map((post) => <li><a href={postPath(post)} data-topic-article>{post.data.title}</a><p>{post.data.description}</p></li>)}
+    </ul>
+  </section>}
+  {related.length > 0 && <section class="topic-group">
+    <h2>{topicCopy[lang][1]}</h2>
+    <ul class="topic-list">
+      {related.map((id) => <li><a href={topicPath(lang, id)}>{topicLabel(lang, id)}</a></li>)}
+    </ul>
+  </section>}
+</Layout>
