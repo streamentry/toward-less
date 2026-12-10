@@ -37,3 +37,7 @@ When the user explicitly requests publication, produce and check the complete 18
 ## SEO / GEO release discipline
 
 Read `docs/SEO_GEO.md`. Prioritize original, helpful, evidence-backed writing, stable indexable URLs, localized metadata, accurate provenance, meaningful updates, and actual deployment verification. Never add fabricated author profiles, citations, structured data, keyword stuffing or AI-only content to influence search. Run the SEO regression gate as part of `pnpm verify` and inspect live pages after a successful deployment. Do not claim ranking, indexing, or AI-citation improvements without measured data.
+
+## Semantic topics
+
+Read `docs/TOPICS.md` before drafting. Every new published family must declare the same ordered 2–5 specific topic IDs in all 18 frontmatters using a single-line `topics: [primary-id, secondary-id]` array. Use only the controlled IDs in `src/data/topics.json`. Preserve broad `tags`, assign topics from substantive content, avoid synonyms/keyword stuffing, and keep the primary topic first. Existing families resolve their topics via the historical map. Do not change URLs, article bodies, attribution or modification dates merely to change topics. The translation and SEO gates verify topic coverage, consistency, hub membership and sitemap rules. Never claim deployment or traffic improvements without verification.

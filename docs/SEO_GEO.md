@@ -26,3 +26,7 @@ Track a 28-day baseline and compare against the next 28 days: indexed canonical 
 ## Release gate
 
 Run pnpm build && pnpm verify. The SEO regression gate checks generated HTML, canonical URLs, article identities, timestamps, author attribution, language reciprocity, related links and sitemap coverage. Existing accessibility and translation gates stay enabled. After the deploy job succeeds, verify the actual public URLs and XML. Review indexing data periodically rather than assuming that deployment equals indexing.
+
+## Semantic topic discovery
+
+See [TOPICS.md](TOPICS.md). The controlled taxonomy links article families to localized topic hubs without manufacturing keyword pages. Hub indexing requires at least five due published articles and a localized introduction. This threshold is internal, not a ranking factor. Submit `https://streamentry.github.io/toward-less/sitemap-topics.xml` alongside the existing sitemaps and measure indexing and discovery. Review topical relevance and original introductions over time.

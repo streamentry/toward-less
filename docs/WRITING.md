@@ -98,3 +98,7 @@ When the user explicitly requests publication, create and check all 18 full-lang
 ## Search and AI discovery
 
 Follow [SEO and generative-search quality](SEO_GEO.md). Write a descriptive localized title and accurate unique description; keep the central answer and evidence easy to find. Preserve URL and language identity, cite exact sources, and disclose AI-assisted translations honestly. Avoid publishing search-keyword variations, invented expertise or fake freshness. Every release must pass the SEO regression gate and the existing publication checks.
+
+## Semantic topic assignments (required)
+
+Read [the topic taxonomy and editorial workflow](TOPICS.md). For every new article, choose 2–5 distinct controlled semantic topic IDs, primary first, from `src/data/topics.json`; add the identical one-line `topics: [primary-id, secondary-id]` array to all 18 editions. Keep the existing broad `tags` for category archives. Choose topics after reading the article, not from search-volume guesses or incidental words. Never translate topic IDs or add keyword synonyms. Review the localized topic hub, related reading and validation results; correct genuine misclassifications. Do not alter dates or slugs for a metadata-only change.

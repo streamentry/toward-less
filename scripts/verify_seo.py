@@ -27,6 +27,8 @@ class Page(HTMLParser):
         self.jsonld = []
         self.related = []
         self.author_links = []
+        self.topic_links = []
+        self.topic_articles = []
         self.title = ""
         self.in_title = False
         self.in_json = False
@@ -41,6 +43,8 @@ class Page(HTMLParser):
         if tag == "link" and a.get("hreflang"): self.alts[a["hreflang"]] = a.get("href")
         if tag == "a" and "data-related-post" in a: self.related.append(a.get("href"))
         if tag == "a" and a.get("rel") == "author": self.author_links.append(a.get("href"))
+        if tag == "a" and "data-topic" in a: self.topic_links.append((a["data-topic"], a.get("href")))
+        if tag == "a" and "data-topic-article" in a: self.topic_articles.append(a.get("href"))
         if tag == "title": self.in_title = True
         if tag == "script" and a.get("type") == "application/ld+json":
             self.in_json = True
@@ -72,6 +76,14 @@ for node in sitemap.findall("sm:url", NS):
         {a.get("hreflang"): a.get("href") for a in node.findall("xhtml:link", NS)},
     )
 
+taxonomy = json.loads(Path("src/data/topics.json").read_text(encoding="utf-8"))
+topic_routes = {}
+topic_sitemap = {}
+for node in ET.parse(ROOT / "sitemap-topics.xml").getroot().findall("sm:url", NS):
+    loc = node.findtext("sm:loc", namespaces=NS)
+    check(loc not in topic_sitemap, f"Duplicate topic sitemap entry: {loc}")
+    topic_sitemap[loc] = {a.get("hreflang"): a.get("href") for a in node.findall("xhtml:link", NS)}
+
 pages = {}
 for lang in LANGS:
     for file in (ROOT / lang / "posts").glob("*/index.html"):
@@ -102,6 +114,14 @@ for lang in LANGS:
         check(len(page.related) <= 3 and len(set(page.related)) == len(page.related), f"Duplicate/excess recommendations: {url}")
         for href in page.related:
             check(bool(href and href.startswith(f"{BASE}/{lang}/posts/") and SITE + href != url), f"Wrong related article: {url} -> {href}")
+        ids = [id for id, href in page.topic_links]
+        check(2 <= len(ids) <= 5 and len(set(ids)) == len(ids) and all(id in taxonomy for id in ids), f"Missing or invalid article topics: {url}")
+        if all(id in taxonomy for id in ids):
+            check(data.get("keywords") == [taxonomy[id]["copy"][lang]["label"] for id in ids], f"Localized topic schema mismatch: {url}")
+            check([x.get("url") for x in data.get("about", [])] == [f"{SITE}{BASE}/{lang}/topics/{id}/" for id in ids], f"Topic entity links mismatch: {url}")
+        for id, href in page.topic_links:
+            check(href == f"{BASE}/{lang}/topics/{id}/", f"Wrong topic link: {url} -> {href}")
+            topic_routes.setdefault(SITE + str(href), set()).add(url)
         lastmod, alts = entries.get(url, (None, {}))
         check(lastmod == data.get("dateModified") and bool(lastmod), f"Missing article sitemap or freshness mismatch: {url}")
         check(alts == page.alts, f"HTML and sitemap language annotations differ: {url}")
@@ -112,8 +132,40 @@ for url, page in pages.items():
         if lang == "x-default": continue
         other = pages.get(target)
         check(other is not None and other.alts == page.alts, f"Nonreciprocal hreflang: {url} -> {target}")
+        if other is not None:
+            check([id for id, _ in other.topic_links] == [id for id, _ in page.topic_links], f"Topics differ across translations: {url} -> {target}")
     for href in page.related:
         check(SITE + str(href) in pages, f"Broken recommendation: {url} -> {href}")
+
+hub_pages = {}
+for lang in LANGS:
+    directory = ROOT / lang / "topics"
+    check((directory / "index.html").is_file(), f"Missing topic directory: {lang}")
+    for file in directory.glob("*/index.html"):
+        hub = Page(file)
+        url = page_url(file)
+        hub_pages[url] = hub
+        id = file.parent.name
+        check(id in taxonomy, f"Unknown topic route: {url}")
+        expected = topic_routes.get(url, set())
+        actual = [SITE + str(href) for href in hub.topic_articles]
+        check(bool(expected) and set(actual) == expected and len(actual) == len(set(actual)), f"Wrong or duplicate hub membership: {url}")
+        check(hub.canonical == url and hub.lang == TAGS[lang], f"Topic canonical or language mismatch: {url}")
+        indexable = len(expected) >= 5
+        check(("noindex" not in hub.meta.get("robots", "")) == indexable, f"Thin topic indexability mismatch: {url}")
+        check((url in topic_sitemap) == indexable, f"Topic sitemap eligibility mismatch: {url}")
+        if indexable:
+            data = next((v for v in hub.jsonld if v.get("@type") == "CollectionPage"), {})
+            check(data.get("url") == url and data.get("name") == taxonomy[id]["copy"][lang]["label"], f"Missing or inconsistent topic schema: {url}")
+            check([x.get("url") for x in data.get("mainEntity", {}).get("itemListElement", [])] == actual, f"Topic ItemList mismatch: {url}")
+            check(hub.alts == topic_sitemap.get(url), f"Topic HTML/sitemap hreflang mismatch: {url}")
+check(set(hub_pages) == set(topic_routes), "Topic hubs and article assignments differ")
+check(set(topic_sitemap) == {url for url, posts in topic_routes.items() if len(posts) >= 5}, "Topic sitemap coverage differs")
+for url, hub in hub_pages.items():
+    for lang, target in hub.alts.items():
+        if lang == "x-default": continue
+        other = hub_pages.get(target)
+        check(other is not None and other.alts == hub.alts, f"Nonreciprocal topic hreflang: {url} -> {target}")
 
 for lang in LANGS:
     home = Page(ROOT / lang / "index.html")
@@ -132,8 +184,11 @@ for file in ROOT.glob("sitemap*.xml"):
         url = loc.text or ""
         path = urlsplit(url).path
         check(path.rstrip("/") != BASE, f"Noindex language selector in {file.name}")
+        if url in hub_pages:
+            check(url in topic_sitemap, f"Thin topic in sitemap: {url}")
+            check(file.name == "sitemap-topics.xml", f"Duplicate topic sitemap route: {url}")
         check(not re.search(r"/(?:search|style-guide|404)(?:/|\.html)?$", path), f"Utility route in {file.name}: {url}")
 
 if errors:
     raise SystemExit("SEO validation failed:\n" + "\n".join(errors[:100]))
-print(f"PASS: {len(pages)} article identities, canonical URLs, exact sitemaps, reciprocal hreflang, related links and {len(LANGS)} author profiles.")
+print(f"PASS: {len(pages)} article identities, topic assignments, {len(hub_pages)} localized hubs ({len(topic_sitemap)} indexable), exact sitemaps, reciprocal hreflang, related links and {len(LANGS)} author profiles.")

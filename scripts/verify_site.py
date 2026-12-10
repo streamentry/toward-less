@@ -81,7 +81,7 @@ for lang in LANGS:
     for route in ("search/index.html", "style-guide/index.html"):
         if not documents[ROOT / lang / route].noindex: errors.append(f"Missing noindex: {lang}/{route}")
 
-for asset in ("favicon.svg", "og.png", "pagefind/pagefind.js", "pagefind/pagefind-ui.js", "pagefind/pagefind-ui.css", "sitemap.xml", "sitemap-index.xml", "robots.txt"):
+for asset in ("favicon.svg", "og.png", "pagefind/pagefind.js", "pagefind/pagefind-ui.js", "pagefind/pagefind-ui.css", "sitemap.xml", "sitemap-index.xml", "sitemap-topics.xml", "robots.txt"):
     if not (ROOT / asset).is_file(): errors.append(f"Missing asset: {asset}")
 for sitemap in ROOT.glob("sitemap*.xml"):
     text = sitemap.read_text(encoding="utf-8")
