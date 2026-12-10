@@ -1,0 +1,2543 @@
+{
+  "ai": {
+    "category": "technology",
+    "copy": {
+      "en": {
+        "label": "Artificial intelligence",
+        "intro": "How models work, where they fail, and how people can retain judgment when using them."
+      },
+      "vi": {
+        "label": "Trí tuệ nhân tạo",
+        "intro": "Tìm hiểu cơ chế, giới hạn của AI và cách giữ năng lực phán đoán khi sử dụng."
+      },
+      "zh": {
+        "label": "人工智能",
+        "intro": "理解模型的原理、局限以及使用时如何保留独立判断。"
+      },
+      "hi": {
+        "label": "कृत्रिम बुद्धिमत्ता",
+        "intro": "मॉडल कैसे काम करते हैं, कहाँ चूकते हैं और अपने निर्णय कैसे सुरक्षित रखें।"
+      },
+      "es": {
+        "label": "Inteligencia artificial",
+        "intro": "Cómo funcionan los modelos, sus límites y el juicio humano."
+      },
+      "ar": {
+        "label": "الذكاء الاصطناعي",
+        "intro": "كيف تعمل النماذج وأين تخطئ وكيف نحافظ على الحكم البشري."
+      },
+      "fr": {
+        "label": "Intelligence artificielle",
+        "intro": "Fonctionnement des modèles, limites et préservation du jugement humain."
+      },
+      "bn": {
+        "label": "কৃত্রিম বুদ্ধিমত্তা",
+        "intro": "মডেলের কাজ, সীমাবদ্ধতা ও মানুষের বিচারবোধ রক্ষা।"
+      },
+      "pt": {
+        "label": "Inteligência artificial",
+        "intro": "Funcionamento dos modelos, limites e julgamento humano."
+      },
+      "id": {
+        "label": "Kecerdasan buatan",
+        "intro": "Cara kerja model, keterbatasan, dan penilaian manusia."
+      },
+      "ur": {
+        "label": "مصنوعی ذہانت",
+        "intro": "ماڈل کیسے کام کرتے ہیں، ان کی حدود اور انسانی فیصلہ۔"
+      },
+      "ja": {
+        "label": "人工知能",
+        "intro": "モデルの仕組み、限界、人間の判断を保つ方法。"
+      },
+      "ko": {
+        "label": "인공지능",
+        "intro": "모델의 작동 원리, 한계, 인간의 판단을 지키는 방법."
+      },
+      "th": {
+        "label": "ปัญญาประดิษฐ์",
+        "intro": "การทำงานของโมเดล ข้อจำกัด และการรักษาวิจารณญาณของมนุษย์"
+      },
+      "ms": {
+        "label": "Kecerdasan buatan",
+        "intro": "Cara model berfungsi, batasannya dan pertimbangan manusia."
+      },
+      "ru": {
+        "label": "Искусственный интеллект",
+        "intro": "Работа моделей, их ограничения и сохранение человеческого суждения."
+      },
+      "mr": {
+        "label": "कृत्रिम बुद्धिमत्ता",
+        "intro": "मॉडेलचे कार्य, मर्यादा आणि मानवी निर्णयक्षमता जपणे."
+      },
+      "fa": {
+        "label": "هوش مصنوعی",
+        "intro": "سازوکار مدل‌ها، محدودیت‌ها و حفظ قضاوت انسانی."
+      }
+    }
+  },
+  "ai-agents": {
+    "category": "technology",
+    "copy": {
+      "en": {
+        "label": "AI agents",
+        "intro": "Delegation, tool use, feedback loops and reliable oversight in agentic workflows."
+      },
+      "vi": {
+        "label": "Tác nhân AI",
+        "intro": "Ủy quyền, dùng công cụ, vòng phản hồi và kiểm soát độ tin cậy của tác nhân."
+      },
+      "zh": {
+        "label": "AI 智能体",
+        "intro": "智能体的委托、工具使用、反馈闭环和可靠监督。"
+      },
+      "hi": {
+        "label": "AI एजेंट",
+        "intro": "काम सौंपना, उपकरण, प्रतिक्रिया चक्र और विश्वसनीय निगरानी।"
+      },
+      "es": {
+        "label": "Agentes de IA",
+        "intro": "Delegación, herramientas, bucles de feedback y supervisión fiable."
+      },
+      "ar": {
+        "label": "وكلاء الذكاء الاصطناعي",
+        "intro": "التفويض والأدوات وحلقات التغذية الراجعة والرقابة الموثوقة."
+      },
+      "fr": {
+        "label": "Agents IA",
+        "intro": "Délégation, outils, boucles de retour et supervision fiable."
+      },
+      "bn": {
+        "label": "AI এজেন্ট",
+        "intro": "কাজ অর্পণ, সরঞ্জাম, প্রতিক্রিয়া চক্র ও নির্ভরযোগ্য তদারকি।"
+      },
+      "pt": {
+        "label": "Agentes de IA",
+        "intro": "Delegação, ferramentas, feedback e supervisão confiável."
+      },
+      "id": {
+        "label": "Agen AI",
+        "intro": "Delegasi, alat, umpan balik, dan pengawasan yang andal."
+      },
+      "ur": {
+        "label": "AI ایجنٹ",
+        "intro": "تفویض، آلات، فیڈبیک اور قابل اعتماد نگرانی۔"
+      },
+      "ja": {
+        "label": "AIエージェント",
+        "intro": "委任、ツール、フィードバック、信頼できる監督。"
+      },
+      "ko": {
+        "label": "AI 에이전트",
+        "intro": "위임, 도구, 피드백 루프, 신뢰할 수 있는 감독."
+      },
+      "th": {
+        "label": "เอเจนต์ AI",
+        "intro": "การมอบหมายงาน เครื่องมือ วงจรป้อนกลับ และการกำกับดูแล"
+      },
+      "ms": {
+        "label": "Ejen AI",
+        "intro": "Delegasi, alat, gelung maklum balas dan penyeliaan."
+      },
+      "ru": {
+        "label": "ИИ-агенты",
+        "intro": "Делегирование, инструменты, обратная связь и надзор."
+      },
+      "mr": {
+        "label": "AI एजंट",
+        "intro": "काम सोपवणे, साधने, अभिप्राय आणि विश्वासार्ह देखरेख."
+      },
+      "fa": {
+        "label": "عامل‌های هوش مصنوعی",
+        "intro": "واگذاری کار، ابزار، بازخورد و نظارت قابل اعتماد."
+      }
+    }
+  },
+  "software-engineering": {
+    "category": "technology",
+    "copy": {
+      "en": {
+        "label": "Software engineering",
+        "intro": "Design, testing, maintainability and responsibility for software that people depend on."
+      },
+      "vi": {
+        "label": "Kỹ nghệ phần mềm",
+        "intro": "Thiết kế, kiểm thử, bảo trì và trách nhiệm với hệ thống người dùng phụ thuộc."
+      },
+      "zh": {
+        "label": "软件工程",
+        "intro": "设计、测试、可维护性以及可靠软件的责任。"
+      },
+      "hi": {
+        "label": "सॉफ्टवेयर इंजीनियरिंग",
+        "intro": "डिजाइन, परीक्षण, रखरखाव और विश्वसनीय सॉफ्टवेयर की जिम्मेदारी।"
+      },
+      "es": {
+        "label": "Ingeniería de software",
+        "intro": "Diseño, pruebas, mantenimiento y responsabilidad por sistemas fiables."
+      },
+      "ar": {
+        "label": "هندسة البرمجيات",
+        "intro": "التصميم والاختبار والصيانة والمسؤولية عن الأنظمة الموثوقة."
+      },
+      "fr": {
+        "label": "Génie logiciel",
+        "intro": "Conception, tests, maintenance et responsabilité des systèmes fiables."
+      },
+      "bn": {
+        "label": "সফটওয়্যার প্রকৌশল",
+        "intro": "নকশা, পরীক্ষা, রক্ষণাবেক্ষণ ও নির্ভরযোগ্য সফটওয়্যারের দায়িত্ব।"
+      },
+      "pt": {
+        "label": "Engenharia de software",
+        "intro": "Projeto, testes, manutenção e responsabilidade por sistemas confiáveis."
+      },
+      "id": {
+        "label": "Rekayasa perangkat lunak",
+        "intro": "Desain, pengujian, pemeliharaan, dan tanggung jawab sistem."
+      },
+      "ur": {
+        "label": "سافٹ ویئر انجینئرنگ",
+        "intro": "ڈیزائن، جانچ، دیکھ بھال اور قابل اعتماد نظام کی ذمہ داری۔"
+      },
+      "ja": {
+        "label": "ソフトウェア工学",
+        "intro": "設計、テスト、保守性、信頼できるシステムへの責任。"
+      },
+      "ko": {
+        "label": "소프트웨어 공학",
+        "intro": "설계, 테스트, 유지보수, 신뢰할 수 있는 시스템의 책임."
+      },
+      "th": {
+        "label": "วิศวกรรมซอฟต์แวร์",
+        "intro": "การออกแบบ ทดสอบ บำรุงรักษา และความรับผิดชอบต่อระบบ"
+      },
+      "ms": {
+        "label": "Kejuruteraan perisian",
+        "intro": "Reka bentuk, ujian, penyelenggaraan dan tanggungjawab sistem."
+      },
+      "ru": {
+        "label": "Программная инженерия",
+        "intro": "Проектирование, тестирование, сопровождение и ответственность."
+      },
+      "mr": {
+        "label": "सॉफ्टवेअर अभियांत्रिकी",
+        "intro": "रचना, चाचणी, देखभाल आणि विश्वासार्ह प्रणालींची जबाबदारी."
+      },
+      "fa": {
+        "label": "مهندسی نرم‌افزار",
+        "intro": "طراحی، آزمون، نگهداشت و مسئولیت سامانه‌های قابل اعتماد."
+      }
+    }
+  },
+  "cybersecurity": {
+    "category": "technology",
+    "copy": {
+      "en": {
+        "label": "Cybersecurity",
+        "intro": "Cryptographic claims, trust boundaries and practical security decisions under uncertainty."
+      },
+      "vi": {
+        "label": "An ninh mạng",
+        "intro": "Các tuyên bố mật mã, ranh giới tin cậy và quyết định bảo mật thực tế."
+      },
+      "zh": {
+        "label": "网络安全",
+        "intro": "密码学主张、信任边界和不确定条件下的安全决策。"
+      },
+      "hi": {
+        "label": "साइबर सुरक्षा",
+        "intro": "क्रिप्टोग्राफी, विश्वास की सीमाएँ और सुरक्षा संबंधी निर्णय।"
+      },
+      "es": {
+        "label": "Ciberseguridad",
+        "intro": "Criptografía, límites de confianza y decisiones de seguridad."
+      },
+      "ar": {
+        "label": "الأمن السيبراني",
+        "intro": "التشفير وحدود الثقة وقرارات الأمن في ظل عدم اليقين."
+      },
+      "fr": {
+        "label": "Cybersécurité",
+        "intro": "Cryptographie, frontières de confiance et décisions de sécurité."
+      },
+      "bn": {
+        "label": "সাইবার নিরাপত্তা",
+        "intro": "ক্রিপ্টোগ্রাফি, আস্থার সীমানা ও নিরাপত্তার সিদ্ধান্ত।"
+      },
+      "pt": {
+        "label": "Cibersegurança",
+        "intro": "Criptografia, limites de confiança e decisões de segurança."
+      },
+      "id": {
+        "label": "Keamanan siber",
+        "intro": "Kriptografi, batas kepercayaan, dan keputusan keamanan."
+      },
+      "ur": {
+        "label": "سائبر سکیورٹی",
+        "intro": "رمزنگاری، اعتماد کی حدود اور سلامتی کے فیصلے۔"
+      },
+      "ja": {
+        "label": "サイバーセキュリティ",
+        "intro": "暗号技術、信頼境界、不確実な状況での安全判断。"
+      },
+      "ko": {
+        "label": "사이버 보안",
+        "intro": "암호학, 신뢰 경계, 불확실성 속 보안 판단."
+      },
+      "th": {
+        "label": "ความมั่นคงไซเบอร์",
+        "intro": "วิทยาการเข้ารหัส ขอบเขตความไว้วางใจ และการตัดสินใจด้านความปลอดภัย"
+      },
+      "ms": {
+        "label": "Keselamatan siber",
+        "intro": "Kriptografi, sempadan kepercayaan dan keputusan keselamatan."
+      },
+      "ru": {
+        "label": "Кибербезопасность",
+        "intro": "Криптография, границы доверия и решения о безопасности."
+      },
+      "mr": {
+        "label": "सायबर सुरक्षा",
+        "intro": "कूटलेखन, विश्वासाच्या सीमा आणि सुरक्षेचे निर्णय."
+      },
+      "fa": {
+        "label": "امنیت سایبری",
+        "intro": "رمزنگاری، مرزهای اعتماد و تصمیم‌های امنیتی."
+      }
+    }
+  },
+  "product-development": {
+    "category": "technology",
+    "copy": {
+      "en": {
+        "label": "Product development",
+        "intro": "Choosing real problems, prototyping, shipping and learning from actual use."
+      },
+      "vi": {
+        "label": "Phát triển sản phẩm",
+        "intro": "Chọn vấn đề thật, làm nguyên mẫu, phát hành và học từ người dùng."
+      },
+      "zh": {
+        "label": "产品开发",
+        "intro": "选择真实问题、制作原型、发布并从实际使用中学习。"
+      },
+      "hi": {
+        "label": "उत्पाद विकास",
+        "intro": "असली समस्याएँ चुनना, नमूने बनाना और वास्तविक उपयोग से सीखना।"
+      },
+      "es": {
+        "label": "Desarrollo de productos",
+        "intro": "Problemas reales, prototipos, lanzamiento y aprendizaje del uso."
+      },
+      "ar": {
+        "label": "تطوير المنتجات",
+        "intro": "اختيار المشكلات الحقيقية والنماذج الأولية والتعلم من الاستخدام."
+      },
+      "fr": {
+        "label": "Développement de produits",
+        "intro": "Problèmes réels, prototypes, lancement et apprentissage par l’usage."
+      },
+      "bn": {
+        "label": "পণ্য উন্নয়ন",
+        "intro": "বাস্তব সমস্যা, প্রোটোটাইপ, প্রকাশ ও ব্যবহার থেকে শেখা।"
+      },
+      "pt": {
+        "label": "Desenvolvimento de produtos",
+        "intro": "Problemas reais, protótipos, lançamento e aprendizado pelo uso."
+      },
+      "id": {
+        "label": "Pengembangan produk",
+        "intro": "Masalah nyata, prototipe, peluncuran, dan pembelajaran dari penggunaan."
+      },
+      "ur": {
+        "label": "مصنوعات کی تیاری",
+        "intro": "حقیقی مسائل، نمونے، اجرا اور استعمال سے سیکھنا۔"
+      },
+      "ja": {
+        "label": "プロダクト開発",
+        "intro": "実際の課題、試作品、リリース、利用からの学習。"
+      },
+      "ko": {
+        "label": "제품 개발",
+        "intro": "실제 문제 선택, 시제품, 출시, 사용에서 배우기."
+      },
+      "th": {
+        "label": "การพัฒนาผลิตภัณฑ์",
+        "intro": "ปัญหาจริง ต้นแบบ การเปิดตัว และการเรียนรู้จากการใช้งาน"
+      },
+      "ms": {
+        "label": "Pembangunan produk",
+        "intro": "Masalah sebenar, prototaip, pelancaran dan pembelajaran daripada penggunaan."
+      },
+      "ru": {
+        "label": "Разработка продуктов",
+        "intro": "Реальные проблемы, прототипы, выпуск и обучение на использовании."
+      },
+      "mr": {
+        "label": "उत्पादन विकास",
+        "intro": "खऱ्या समस्या, नमुने, प्रकाशन आणि वापरातून शिकणे."
+      },
+      "fa": {
+        "label": "توسعهٔ محصول",
+        "intro": "مسئله‌های واقعی، نمونه‌سازی، عرضه و یادگیری از استفاده."
+      }
+    }
+  },
+  "market-research": {
+    "category": "technology",
+    "copy": {
+      "en": {
+        "label": "Market research",
+        "intro": "Customer problems, alternatives and willingness to pay tested against real buyers."
+      },
+      "vi": {
+        "label": "Nghiên cứu thị trường",
+        "intro": "Kiểm chứng vấn đề, giải pháp thay thế và khả năng chi trả với người mua thật."
+      },
+      "zh": {
+        "label": "市场研究",
+        "intro": "通过真实买家验证需求、替代方案和付费意愿。"
+      },
+      "hi": {
+        "label": "बाजार शोध",
+        "intro": "असली खरीदारों से समस्या, विकल्प और भुगतान की इच्छा की जाँच।"
+      },
+      "es": {
+        "label": "Investigación de mercados",
+        "intro": "Validar problemas, alternativas y disposición a pagar con compradores."
+      },
+      "ar": {
+        "label": "أبحاث السوق",
+        "intro": "اختبار مشكلات العملاء والبدائل والاستعداد للدفع مع مشترين حقيقيين."
+      },
+      "fr": {
+        "label": "Étude de marché",
+        "intro": "Vérifier problèmes, alternatives et volonté de payer auprès d’acheteurs."
+      },
+      "bn": {
+        "label": "বাজার গবেষণা",
+        "intro": "বাস্তব ক্রেতার কাছে সমস্যা, বিকল্প ও মূল্য দেওয়ার ইচ্ছা যাচাই।"
+      },
+      "pt": {
+        "label": "Pesquisa de mercado",
+        "intro": "Validar problemas, alternativas e disposição a pagar com compradores."
+      },
+      "id": {
+        "label": "Riset pasar",
+        "intro": "Menguji masalah, alternatif, dan kemauan membayar dengan pembeli nyata."
+      },
+      "ur": {
+        "label": "بازار کی تحقیق",
+        "intro": "حقیقی خریداروں سے مسائل، متبادل اور ادائیگی کی آمادگی جانچنا۔"
+      },
+      "ja": {
+        "label": "市場調査",
+        "intro": "実際の買い手を通じた課題、代替手段、支払意思の検証。"
+      },
+      "ko": {
+        "label": "시장 조사",
+        "intro": "실제 구매자를 통한 문제, 대안, 지불 의사 검증."
+      },
+      "th": {
+        "label": "การวิจัยตลาด",
+        "intro": "ตรวจสอบปัญหา ทางเลือก และความเต็มใจจ่ายกับผู้ซื้อจริง"
+      },
+      "ms": {
+        "label": "Penyelidikan pasaran",
+        "intro": "Uji masalah, alternatif dan kesanggupan membayar dengan pembeli sebenar."
+      },
+      "ru": {
+        "label": "Исследование рынка",
+        "intro": "Проверка проблем, альтернатив и готовности платить с покупателями."
+      },
+      "mr": {
+        "label": "बाजार संशोधन",
+        "intro": "खऱ्या खरेदीदारांशी समस्या, पर्याय आणि पैसे देण्याची तयारी तपासणे."
+      },
+      "fa": {
+        "label": "پژوهش بازار",
+        "intro": "آزمون مشکلات، گزینه‌های جایگزین و تمایل به پرداخت با خریداران واقعی."
+      }
+    }
+  },
+  "distribution": {
+    "category": "technology",
+    "copy": {
+      "en": {
+        "label": "Distribution & sales",
+        "intro": "Reaching buyers, earning trust and turning useful products into sustainable demand."
+      },
+      "vi": {
+        "label": "Phân phối và bán hàng",
+        "intro": "Tiếp cận người mua, tạo niềm tin và chuyển giá trị sản phẩm thành nhu cầu bền vững."
+      },
+      "zh": {
+        "label": "分发与销售",
+        "intro": "接触买家、赢得信任并建立可持续需求。"
+      },
+      "hi": {
+        "label": "वितरण और बिक्री",
+        "intro": "खरीदारों तक पहुँचना, विश्वास और टिकाऊ मांग बनाना।"
+      },
+      "es": {
+        "label": "Distribución y ventas",
+        "intro": "Llegar a compradores, ganar confianza y crear demanda sostenible."
+      },
+      "ar": {
+        "label": "التوزيع والمبيعات",
+        "intro": "الوصول إلى المشترين وكسب الثقة وبناء طلب مستدام."
+      },
+      "fr": {
+        "label": "Distribution et vente",
+        "intro": "Atteindre les acheteurs, gagner leur confiance et créer une demande durable."
+      },
+      "bn": {
+        "label": "বিতরণ ও বিক্রয়",
+        "intro": "ক্রেতার কাছে পৌঁছানো, আস্থা ও টেকসই চাহিদা গড়া।"
+      },
+      "pt": {
+        "label": "Distribuição e vendas",
+        "intro": "Chegar a compradores, conquistar confiança e criar demanda sustentável."
+      },
+      "id": {
+        "label": "Distribusi dan penjualan",
+        "intro": "Menjangkau pembeli, membangun kepercayaan dan permintaan berkelanjutan."
+      },
+      "ur": {
+        "label": "تقسیم اور فروخت",
+        "intro": "خریداروں تک پہنچنا، اعتماد اور پائیدار طلب پیدا کرنا۔"
+      },
+      "ja": {
+        "label": "販売と流通",
+        "intro": "買い手に届き、信頼を得て、持続する需要を育てる。"
+      },
+      "ko": {
+        "label": "유통과 판매",
+        "intro": "구매자에게 도달하고 신뢰와 지속 가능한 수요 만들기."
+      },
+      "th": {
+        "label": "การจัดจำหน่ายและการขาย",
+        "intro": "เข้าถึงผู้ซื้อ สร้างความไว้วางใจและความต้องการที่ยั่งยืน"
+      },
+      "ms": {
+        "label": "Pengedaran dan jualan",
+        "intro": "Menjangkau pembeli, membina kepercayaan dan permintaan mampan."
+      },
+      "ru": {
+        "label": "Дистрибуция и продажи",
+        "intro": "Доступ к покупателям, доверие и устойчивый спрос."
+      },
+      "mr": {
+        "label": "वितरण आणि विक्री",
+        "intro": "खरेदीदारांपर्यंत पोहोचणे, विश्वास आणि टिकाऊ मागणी."
+      },
+      "fa": {
+        "label": "توزیع و فروش",
+        "intro": "دسترسی به خریداران، جلب اعتماد و تقاضای پایدار."
+      }
+    }
+  },
+  "open-source": {
+    "category": "technology",
+    "copy": {
+      "en": {
+        "label": "Open source",
+        "intro": "Reusable public software, ownership, provenance and the work of maintaining shared tools."
+      },
+      "vi": {
+        "label": "Mã nguồn mở",
+        "intro": "Phần mềm công khai có thể tái sử dụng, quyền sở hữu và trách nhiệm duy trì."
+      },
+      "zh": {
+        "label": "开源",
+        "intro": "可复用的公开软件、所有权、来源及维护责任。"
+      },
+      "hi": {
+        "label": "ओपन सोर्स",
+        "intro": "सार्वजनिक पुनःप्रयोग योग्य सॉफ्टवेयर, स्वामित्व और रखरखाव।"
+      },
+      "es": {
+        "label": "Código abierto",
+        "intro": "Software público reutilizable, propiedad, procedencia y mantenimiento."
+      },
+      "ar": {
+        "label": "المصدر المفتوح",
+        "intro": "برمجيات عامة قابلة لإعادة الاستخدام والملكية والصيانة."
+      },
+      "fr": {
+        "label": "Logiciel libre",
+        "intro": "Logiciels publics réutilisables, propriété, provenance et maintenance."
+      },
+      "bn": {
+        "label": "ওপেন সোর্স",
+        "intro": "পুনর্ব্যবহারযোগ্য প্রকাশ্য সফটওয়্যার, মালিকানা ও রক্ষণাবেক্ষণ।"
+      },
+      "pt": {
+        "label": "Código aberto",
+        "intro": "Software público reutilizável, propriedade e manutenção."
+      },
+      "id": {
+        "label": "Sumber terbuka",
+        "intro": "Perangkat lunak publik yang dapat digunakan kembali, kepemilikan, dan pemeliharaan."
+      },
+      "ur": {
+        "label": "اوپن سورس",
+        "intro": "دوبارہ استعمال کے قابل عوامی سافٹ ویئر، ملکیت اور دیکھ بھال۔"
+      },
+      "ja": {
+        "label": "オープンソース",
+        "intro": "再利用できる公開ソフトウェア、所有権、保守。"
+      },
+      "ko": {
+        "label": "오픈 소스",
+        "intro": "재사용 가능한 공개 소프트웨어, 소유권, 유지보수."
+      },
+      "th": {
+        "label": "โอเพนซอร์ส",
+        "intro": "ซอฟต์แวร์สาธารณะที่นำกลับมาใช้ได้ สิทธิความเป็นเจ้าของ และการดูแลรักษา"
+      },
+      "ms": {
+        "label": "Sumber terbuka",
+        "intro": "Perisian awam boleh guna semula, pemilikan dan penyelenggaraan."
+      },
+      "ru": {
+        "label": "Открытый код",
+        "intro": "Публичное повторно используемое ПО, собственность и сопровождение."
+      },
+      "mr": {
+        "label": "मुक्त स्रोत",
+        "intro": "पुन्हा वापरता येणारे सार्वजनिक सॉफ्टवेअर, मालकी आणि देखभाल."
+      },
+      "fa": {
+        "label": "متن‌باز",
+        "intro": "نرم‌افزار عمومی قابل استفادهٔ مجدد، مالکیت و نگهداشت."
+      }
+    }
+  },
+  "games": {
+    "category": "technology",
+    "copy": {
+      "en": {
+        "label": "Games & play",
+        "intro": "Designing engaging games and understanding play as an activity, not just a metric."
+      },
+      "vi": {
+        "label": "Trò chơi",
+        "intro": "Thiết kế trò chơi hấp dẫn và hiểu giá trị của việc chơi ngoài các chỉ số."
+      },
+      "zh": {
+        "label": "游戏与玩耍",
+        "intro": "设计有趣的游戏，理解玩耍而不只关注指标。"
+      },
+      "hi": {
+        "label": "खेल और खेलना",
+        "intro": "दिलचस्प खेल बनाना और खेल के मूल्य को आँकड़ों से आगे समझना।"
+      },
+      "es": {
+        "label": "Juegos y juego libre",
+        "intro": "Diseñar juegos y comprender el valor de jugar más allá de las métricas."
+      },
+      "ar": {
+        "label": "الألعاب واللعب",
+        "intro": "تصميم ألعاب ممتعة وفهم قيمة اللعب خارج المقاييس."
+      },
+      "fr": {
+        "label": "Jeux et jeu libre",
+        "intro": "Concevoir des jeux et comprendre la valeur du jeu au-delà des chiffres."
+      },
+      "bn": {
+        "label": "গেম ও খেলা",
+        "intro": "আকর্ষণীয় গেম তৈরি ও পরিমাপের বাইরে খেলার মূল্য।"
+      },
+      "pt": {
+        "label": "Jogos e brincadeiras",
+        "intro": "Criar jogos e entender o valor de brincar além das métricas."
+      },
+      "id": {
+        "label": "Gim dan bermain",
+        "intro": "Merancang gim dan memahami nilai bermain melampaui metrik."
+      },
+      "ur": {
+        "label": "کھیل",
+        "intro": "دلچسپ کھیل بنانا اور اعداد سے آگے کھیل کی قدر سمجھنا۔"
+      },
+      "ja": {
+        "label": "ゲームと遊び",
+        "intro": "ゲーム設計と、指標だけでは測れない遊びの価値。"
+      },
+      "ko": {
+        "label": "게임과 놀이",
+        "intro": "게임 설계와 지표를 넘어서는 놀이의 가치."
+      },
+      "th": {
+        "label": "เกมและการเล่น",
+        "intro": "ออกแบบเกมและเข้าใจคุณค่าของการเล่นที่มากกว่าตัวชี้วัด"
+      },
+      "ms": {
+        "label": "Permainan",
+        "intro": "Reka bentuk permainan dan nilainya melangkaui metrik."
+      },
+      "ru": {
+        "label": "Игры и игра",
+        "intro": "Дизайн игр и ценность игры за пределами метрик."
+      },
+      "mr": {
+        "label": "खेळ",
+        "intro": "खेळांची रचना आणि मोजमापापलीकडील खेळाचे मूल्य."
+      },
+      "fa": {
+        "label": "بازی‌ها و بازی کردن",
+        "intro": "طراحی بازی و درک ارزش بازی فراتر از سنجه‌ها."
+      }
+    }
+  },
+  "future-of-work": {
+    "category": "technology",
+    "copy": {
+      "en": {
+        "label": "Future of work",
+        "intro": "How technology changes jobs, skills, organizations and the distribution of opportunity."
+      },
+      "vi": {
+        "label": "Tương lai việc làm",
+        "intro": "Công nghệ thay đổi việc làm, kỹ năng, tổ chức và phân bổ cơ hội ra sao."
+      },
+      "zh": {
+        "label": "工作未来",
+        "intro": "技术如何改变职业、技能、组织和机会分配。"
+      },
+      "hi": {
+        "label": "काम का भविष्य",
+        "intro": "तकनीक से नौकरियों, कौशल, संस्थाओं और अवसरों में बदलाव।"
+      },
+      "es": {
+        "label": "Futuro del trabajo",
+        "intro": "Cómo la tecnología cambia empleos, competencias, organizaciones y oportunidades."
+      },
+      "ar": {
+        "label": "مستقبل العمل",
+        "intro": "كيف تغير التقنية الوظائف والمهارات والمؤسسات والفرص."
+      },
+      "fr": {
+        "label": "Avenir du travail",
+        "intro": "Effets des technologies sur les emplois, compétences, organisations et chances."
+      },
+      "bn": {
+        "label": "কাজের ভবিষ্যৎ",
+        "intro": "প্রযুক্তি কীভাবে চাকরি, দক্ষতা, প্রতিষ্ঠান ও সুযোগ বদলায়।"
+      },
+      "pt": {
+        "label": "Futuro do trabalho",
+        "intro": "Mudanças tecnológicas em empregos, habilidades, organizações e oportunidades."
+      },
+      "id": {
+        "label": "Masa depan kerja",
+        "intro": "Dampak teknologi pada pekerjaan, keterampilan, organisasi, dan peluang."
+      },
+      "ur": {
+        "label": "کام کا مستقبل",
+        "intro": "ٹیکنالوجی کے ذریعے ملازمتوں، ہنر، اداروں اور مواقع میں تبدیلی۔"
+      },
+      "ja": {
+        "label": "仕事の未来",
+        "intro": "技術による仕事、技能、組織、機会の変化。"
+      },
+      "ko": {
+        "label": "일의 미래",
+        "intro": "기술이 일자리, 역량, 조직, 기회를 바꾸는 방식."
+      },
+      "th": {
+        "label": "อนาคตของงาน",
+        "intro": "เทคโนโลยีเปลี่ยนงาน ทักษะ องค์กร และโอกาสอย่างไร"
+      },
+      "ms": {
+        "label": "Masa depan pekerjaan",
+        "intro": "Perubahan teknologi pada kerja, kemahiran, organisasi dan peluang."
+      },
+      "ru": {
+        "label": "Будущее труда",
+        "intro": "Влияние технологий на работу, навыки, организации и возможности."
+      },
+      "mr": {
+        "label": "कामाचे भविष्य",
+        "intro": "तंत्रज्ञानामुळे नोकऱ्या, कौशल्ये, संस्था आणि संधींमधील बदल."
+      },
+      "fa": {
+        "label": "آیندهٔ کار",
+        "intro": "تغییر شغل، مهارت، سازمان و فرصت‌ها با فناوری."
+      }
+    }
+  },
+  "science": {
+    "category": "technology",
+    "copy": {
+      "en": {
+        "label": "Science & discovery",
+        "intro": "Research methods, scientific advances and the difference between a possibility and an established result."
+      },
+      "vi": {
+        "label": "Khoa học và khám phá",
+        "intro": "Phương pháp nghiên cứu, tiến bộ khoa học và phân biệt khả năng với kết quả đã xác lập."
+      },
+      "zh": {
+        "label": "科学与发现",
+        "intro": "研究方法、科学进展以及可能性与确立结果的区别。"
+      },
+      "hi": {
+        "label": "विज्ञान और खोज",
+        "intro": "शोध विधियाँ, वैज्ञानिक प्रगति और संभावना बनाम स्थापित निष्कर्ष।"
+      },
+      "es": {
+        "label": "Ciencia y descubrimiento",
+        "intro": "Métodos, avances y diferencia entre posibilidad y resultado establecido."
+      },
+      "ar": {
+        "label": "العلم والاكتشاف",
+        "intro": "مناهج البحث والتقدم العلمي والفرق بين الإمكان والنتيجة المثبتة."
+      },
+      "fr": {
+        "label": "Science et découverte",
+        "intro": "Méthodes, avancées et distinction entre possibilité et résultat établi."
+      },
+      "bn": {
+        "label": "বিজ্ঞান ও আবিষ্কার",
+        "intro": "গবেষণার পদ্ধতি, অগ্রগতি এবং সম্ভাবনা ও প্রতিষ্ঠিত ফলের পার্থক্য।"
+      },
+      "pt": {
+        "label": "Ciência e descoberta",
+        "intro": "Métodos, avanços e diferença entre possibilidade e resultado estabelecido."
+      },
+      "id": {
+        "label": "Sains dan penemuan",
+        "intro": "Metode, kemajuan, dan perbedaan kemungkinan dengan hasil yang terbukti."
+      },
+      "ur": {
+        "label": "سائنس اور دریافت",
+        "intro": "تحقیق، پیش رفت اور امکان و ثابت شدہ نتیجے کا فرق۔"
+      },
+      "ja": {
+        "label": "科学と発見",
+        "intro": "研究方法、科学の進歩、可能性と確立した結果の違い。"
+      },
+      "ko": {
+        "label": "과학과 발견",
+        "intro": "연구 방법, 과학적 진전, 가능성과 확립된 결과의 차이."
+      },
+      "th": {
+        "label": "วิทยาศาสตร์และการค้นพบ",
+        "intro": "วิธีวิจัย ความก้าวหน้า และความต่างระหว่างความเป็นไปได้กับผลที่ยืนยันแล้ว"
+      },
+      "ms": {
+        "label": "Sains dan penemuan",
+        "intro": "Kaedah, kemajuan dan beza kemungkinan dengan hasil terbukti."
+      },
+      "ru": {
+        "label": "Наука и открытия",
+        "intro": "Методы, достижения и различие возможности и установленного результата."
+      },
+      "mr": {
+        "label": "विज्ञान आणि शोध",
+        "intro": "संशोधन पद्धती, प्रगती आणि शक्यता व सिद्ध निकाल यांतील फरक."
+      },
+      "fa": {
+        "label": "علم و کشف",
+        "intro": "روش پژوهش، پیشرفت علمی و فرق امکان با نتیجهٔ تثبیت‌شده."
+      }
+    }
+  },
+  "decision-making": {
+    "category": "life",
+    "copy": {
+      "en": {
+        "label": "Decision-making",
+        "intro": "Choosing under uncertainty, weighing trade-offs and revising decisions after feedback."
+      },
+      "vi": {
+        "label": "Ra quyết định",
+        "intro": "Lựa chọn trong bất định, cân nhắc đánh đổi và cập nhật quyết định từ phản hồi."
+      },
+      "zh": {
+        "label": "决策",
+        "intro": "在不确定中选择、权衡并根据反馈修正判断。"
+      },
+      "hi": {
+        "label": "निर्णय लेना",
+        "intro": "अनिश्चितता में चुनाव, समझौते और प्रतिक्रिया के बाद संशोधन।"
+      },
+      "es": {
+        "label": "Toma de decisiones",
+        "intro": "Elegir bajo incertidumbre, valorar costes y revisar con feedback."
+      },
+      "ar": {
+        "label": "اتخاذ القرار",
+        "intro": "الاختيار في ظل عدم اليقين والموازنة والمراجعة بعد التغذية الراجعة."
+      },
+      "fr": {
+        "label": "Prise de décision",
+        "intro": "Choisir dans l’incertitude, arbitrer et réviser avec les retours."
+      },
+      "bn": {
+        "label": "সিদ্ধান্ত গ্রহণ",
+        "intro": "অনিশ্চয়তায় নির্বাচন, বিনিময় বিবেচনা ও প্রতিক্রিয়ায় সংশোধন।"
+      },
+      "pt": {
+        "label": "Tomada de decisão",
+        "intro": "Escolher sob incerteza, ponderar escolhas e revisar com feedback."
+      },
+      "id": {
+        "label": "Pengambilan keputusan",
+        "intro": "Memilih dalam ketidakpastian, menimbang konsekuensi, dan menyesuaikan."
+      },
+      "ur": {
+        "label": "فیصلہ سازی",
+        "intro": "غیر یقینی میں انتخاب، موازنہ اور فیڈبیک سے نظرثانی۔"
+      },
+      "ja": {
+        "label": "意思決定",
+        "intro": "不確実な状況での選択、トレードオフ、フィードバックによる修正。"
+      },
+      "ko": {
+        "label": "의사결정",
+        "intro": "불확실성 속 선택, 상충 관계, 피드백을 통한 수정."
+      },
+      "th": {
+        "label": "การตัดสินใจ",
+        "intro": "เลือกในความไม่แน่นอน ชั่งผลได้เสีย และทบทวนจากข้อมูลย้อนกลับ"
+      },
+      "ms": {
+        "label": "Pembuatan keputusan",
+        "intro": "Memilih dalam ketidakpastian, menimbang kompromi dan menyemak."
+      },
+      "ru": {
+        "label": "Принятие решений",
+        "intro": "Выбор при неопределённости, компромиссы и пересмотр по обратной связи."
+      },
+      "mr": {
+        "label": "निर्णय घेणे",
+        "intro": "अनिश्चिततेत निवड, तडजोडी आणि अभिप्रायावरून सुधारणा."
+      },
+      "fa": {
+        "label": "تصمیم‌گیری",
+        "intro": "انتخاب در عدم قطعیت، سنجش بده‌بستان و بازنگری با بازخورد."
+      }
+    }
+  },
+  "entrepreneurship": {
+    "category": "life",
+    "copy": {
+      "en": {
+        "label": "Entrepreneurship",
+        "intro": "Building businesses with limited resources, real demand and survivable downside."
+      },
+      "vi": {
+        "label": "Khởi nghiệp",
+        "intro": "Xây doanh nghiệp với nguồn lực hữu hạn, nhu cầu thật và rủi ro có thể chịu được."
+      },
+      "zh": {
+        "label": "创业",
+        "intro": "在资源有限、真实需求和可承受风险下建设企业。"
+      },
+      "hi": {
+        "label": "उद्यमिता",
+        "intro": "सीमित संसाधन, वास्तविक मांग और सहने योग्य जोखिम के साथ व्यवसाय।"
+      },
+      "es": {
+        "label": "Emprendimiento",
+        "intro": "Crear empresas con recursos limitados, demanda real y riesgo asumible."
+      },
+      "ar": {
+        "label": "ريادة الأعمال",
+        "intro": "بناء أعمال بموارد محدودة وطلب حقيقي ومخاطر قابلة للتحمل."
+      },
+      "fr": {
+        "label": "Entrepreneuriat",
+        "intro": "Créer avec des moyens limités, une demande réelle et un risque supportable."
+      },
+      "bn": {
+        "label": "উদ্যোক্তা জীবন",
+        "intro": "সীমিত সম্পদ, বাস্তব চাহিদা ও সহনীয় ঝুঁকিতে ব্যবসা গড়া।"
+      },
+      "pt": {
+        "label": "Empreendedorismo",
+        "intro": "Construir negócios com recursos limitados, demanda real e risco suportável."
+      },
+      "id": {
+        "label": "Kewirausahaan",
+        "intro": "Membangun bisnis dengan sumber daya terbatas, permintaan nyata, dan risiko terukur."
+      },
+      "ur": {
+        "label": "کاروبار سازی",
+        "intro": "محدود وسائل، حقیقی طلب اور قابل برداشت خطرے سے کاروبار بنانا۔"
+      },
+      "ja": {
+        "label": "起業",
+        "intro": "限られた資源、実際の需要、耐えられるリスクで事業を育てる。"
+      },
+      "ko": {
+        "label": "창업",
+        "intro": "제한된 자원, 실제 수요, 감당할 수 있는 위험으로 사업 만들기."
+      },
+      "th": {
+        "label": "การเป็นผู้ประกอบการ",
+        "intro": "สร้างธุรกิจด้วยทรัพยากรจำกัด ความต้องการจริง และความเสี่ยงที่รับได้"
+      },
+      "ms": {
+        "label": "Keusahawanan",
+        "intro": "Membina perniagaan dengan sumber terhad, permintaan sebenar dan risiko mampu ditanggung."
+      },
+      "ru": {
+        "label": "Предпринимательство",
+        "intro": "Создание бизнеса с ограниченными ресурсами, спросом и переносимым риском."
+      },
+      "mr": {
+        "label": "उद्योजकता",
+        "intro": "मर्यादित साधने, खरी मागणी आणि सहन करता येणारी जोखीम."
+      },
+      "fa": {
+        "label": "کارآفرینی",
+        "intro": "ساخت کسب‌وکار با منابع محدود، تقاضای واقعی و ریسک قابل تحمل."
+      }
+    }
+  },
+  "personal-finance": {
+    "category": "life",
+    "copy": {
+      "en": {
+        "label": "Personal finance",
+        "intro": "Ownership, liquidity, savings and risk without mistaking speculation for security."
+      },
+      "vi": {
+        "label": "Tài chính cá nhân",
+        "intro": "Quyền sở hữu, thanh khoản, tiết kiệm và rủi ro, không nhầm đầu cơ với an toàn."
+      },
+      "zh": {
+        "label": "个人财务",
+        "intro": "所有权、流动性、储蓄与风险，不把投机当安全。"
+      },
+      "hi": {
+        "label": "व्यक्तिगत वित्त",
+        "intro": "स्वामित्व, नकदी, बचत और जोखिम; सट्टे को सुरक्षा न समझें।"
+      },
+      "es": {
+        "label": "Finanzas personales",
+        "intro": "Propiedad, liquidez, ahorro y riesgo sin confundir especulación con seguridad."
+      },
+      "ar": {
+        "label": "المال الشخصي",
+        "intro": "الملكية والسيولة والادخار والمخاطر دون الخلط بين المضاربة والأمان."
+      },
+      "fr": {
+        "label": "Finances personnelles",
+        "intro": "Propriété, liquidités, épargne et risques sans confondre spéculation et sécurité."
+      },
+      "bn": {
+        "label": "ব্যক্তিগত অর্থব্যবস্থা",
+        "intro": "মালিকানা, তারল্য, সঞ্চয় ও ঝুঁকি; জল্পনা নিরাপত্তা নয়।"
+      },
+      "pt": {
+        "label": "Finanças pessoais",
+        "intro": "Propriedade, liquidez, poupança e risco sem confundir especulação com segurança."
+      },
+      "id": {
+        "label": "Keuangan pribadi",
+        "intro": "Kepemilikan, likuiditas, tabungan, dan risiko tanpa menyamakan spekulasi dengan keamanan."
+      },
+      "ur": {
+        "label": "ذاتی مالیات",
+        "intro": "ملکیت، نقدی، بچت اور خطرہ؛ قیاس آرائی کو تحفظ نہ سمجھیں۔"
+      },
+      "ja": {
+        "label": "個人の財務",
+        "intro": "所有、流動性、貯蓄、リスクと投機の区別。"
+      },
+      "ko": {
+        "label": "개인 재무",
+        "intro": "소유권, 유동성, 저축, 위험과 투기의 구분."
+      },
+      "th": {
+        "label": "การเงินส่วนบุคคล",
+        "intro": "ความเป็นเจ้าของ สภาพคล่อง เงินออม และความเสี่ยงโดยไม่สับสนกับการเก็งกำไร"
+      },
+      "ms": {
+        "label": "Kewangan peribadi",
+        "intro": "Pemilikan, kecairan, simpanan dan risiko tanpa menyamakan spekulasi dengan keselamatan."
+      },
+      "ru": {
+        "label": "Личные финансы",
+        "intro": "Собственность, ликвидность, сбережения и риск без иллюзии безопасности."
+      },
+      "mr": {
+        "label": "वैयक्तिक अर्थव्यवस्था",
+        "intro": "मालकी, तरलता, बचत आणि जोखीम; सट्टा म्हणजे सुरक्षितता नव्हे."
+      },
+      "fa": {
+        "label": "مالی شخصی",
+        "intro": "مالکیت، نقدینگی، پس‌انداز و ریسک بدون اشتباه گرفتن سفته‌بازی با امنیت."
+      }
+    }
+  },
+  "parenting": {
+    "category": "life",
+    "copy": {
+      "en": {
+        "label": "Parenting",
+        "intro": "Children's development, play, learning and attentive family relationships."
+      },
+      "vi": {
+        "label": "Nuôi dạy con",
+        "intro": "Sự phát triển, vui chơi, học tập của trẻ và sự hiện diện trong gia đình."
+      },
+      "zh": {
+        "label": "育儿",
+        "intro": "儿童发展、玩耍、学习以及用心的家庭关系。"
+      },
+      "hi": {
+        "label": "पालन-पोषण",
+        "intro": "बच्चों का विकास, खेल, सीखना और परिवार में ध्यानपूर्ण संबंध।"
+      },
+      "es": {
+        "label": "Crianza",
+        "intro": "Desarrollo infantil, juego, aprendizaje y relaciones familiares atentas."
+      },
+      "ar": {
+        "label": "تربية الأبناء",
+        "intro": "نمو الأطفال واللعب والتعلم والعلاقات الأسرية المنتبهة."
+      },
+      "fr": {
+        "label": "Parentalité",
+        "intro": "Développement de l’enfant, jeu, apprentissage et présence familiale."
+      },
+      "bn": {
+        "label": "সন্তান পালন",
+        "intro": "শিশুর বিকাশ, খেলা, শেখা ও মনোযোগী পারিবারিক সম্পর্ক।"
+      },
+      "pt": {
+        "label": "Parentalidade",
+        "intro": "Desenvolvimento infantil, brincadeiras, aprendizado e presença familiar."
+      },
+      "id": {
+        "label": "Pengasuhan anak",
+        "intro": "Perkembangan anak, bermain, belajar, dan hubungan keluarga yang penuh perhatian."
+      },
+      "ur": {
+        "label": "بچوں کی پرورش",
+        "intro": "بچوں کی نشوونما، کھیل، سیکھنا اور توجہ بھرا خاندانی تعلق۔"
+      },
+      "ja": {
+        "label": "子育て",
+        "intro": "子どもの発達、遊び、学び、家族への注意深い関わり。"
+      },
+      "ko": {
+        "label": "육아",
+        "intro": "아동의 발달, 놀이, 학습, 세심한 가족 관계."
+      },
+      "th": {
+        "label": "การเลี้ยงลูก",
+        "intro": "พัฒนาการ การเล่น การเรียนรู้ และความใส่ใจในครอบครัว"
+      },
+      "ms": {
+        "label": "Keibubapaan",
+        "intro": "Perkembangan anak, bermain, pembelajaran dan hubungan keluarga penuh perhatian."
+      },
+      "ru": {
+        "label": "Воспитание детей",
+        "intro": "Развитие, игра, обучение и внимательные семейные отношения."
+      },
+      "mr": {
+        "label": "पालकत्व",
+        "intro": "मुलांचा विकास, खेळ, शिक्षण आणि लक्षपूर्वक कौटुंबिक संबंध."
+      },
+      "fa": {
+        "label": "فرزندپروری",
+        "intro": "رشد کودک، بازی، یادگیری و روابط خانوادگی همراه با توجه."
+      }
+    }
+  },
+  "health": {
+    "category": "life",
+    "copy": {
+      "en": {
+        "label": "Health",
+        "intro": "Preventive care, medical evidence and practical health decisions with appropriate limits."
+      },
+      "vi": {
+        "label": "Sức khỏe",
+        "intro": "Phòng bệnh, bằng chứng y khoa và quyết định sức khỏe có giới hạn phù hợp."
+      },
+      "zh": {
+        "label": "健康",
+        "intro": "预防保健、医学证据与有边界的健康决策。"
+      },
+      "hi": {
+        "label": "स्वास्थ्य",
+        "intro": "निवारक देखभाल, चिकित्सा प्रमाण और सीमाओं के साथ निर्णय।"
+      },
+      "es": {
+        "label": "Salud",
+        "intro": "Prevención, evidencia médica y decisiones con límites adecuados."
+      },
+      "ar": {
+        "label": "الصحة",
+        "intro": "الوقاية والأدلة الطبية والقرارات الصحية ذات الحدود المناسبة."
+      },
+      "fr": {
+        "label": "Santé",
+        "intro": "Prévention, données médicales et décisions avec des limites adaptées."
+      },
+      "bn": {
+        "label": "স্বাস্থ্য",
+        "intro": "প্রতিরোধ, চিকিৎসা প্রমাণ ও যথাযথ সীমার মধ্যে সিদ্ধান্ত।"
+      },
+      "pt": {
+        "label": "Saúde",
+        "intro": "Prevenção, evidências médicas e decisões com limites adequados."
+      },
+      "id": {
+        "label": "Kesehatan",
+        "intro": "Pencegahan, bukti medis, dan keputusan kesehatan dengan batas yang tepat."
+      },
+      "ur": {
+        "label": "صحت",
+        "intro": "احتیاطی نگہداشت، طبی شواہد اور مناسب حدود والے فیصلے۔"
+      },
+      "ja": {
+        "label": "健康",
+        "intro": "予防、医学的根拠、適切な限界を踏まえた判断。"
+      },
+      "ko": {
+        "label": "건강",
+        "intro": "예방, 의학적 근거, 적절한 한계를 고려한 건강 결정."
+      },
+      "th": {
+        "label": "สุขภาพ",
+        "intro": "การป้องกัน หลักฐานทางการแพทย์ และการตัดสินใจอย่างมีขอบเขต"
+      },
+      "ms": {
+        "label": "Kesihatan",
+        "intro": "Pencegahan, bukti perubatan dan keputusan dengan batas wajar."
+      },
+      "ru": {
+        "label": "Здоровье",
+        "intro": "Профилактика, медицинские данные и обоснованные решения."
+      },
+      "mr": {
+        "label": "आरोग्य",
+        "intro": "प्रतिबंध, वैद्यकीय पुरावे आणि योग्य मर्यादांसह निर्णय."
+      },
+      "fa": {
+        "label": "سلامت",
+        "intro": "پیشگیری، شواهد پزشکی و تصمیم‌های سلامت با محدودیت‌های مناسب."
+      }
+    }
+  },
+  "nutrition": {
+    "category": "life",
+    "copy": {
+      "en": {
+        "label": "Nutrition",
+        "intro": "Food, supplements and metabolic health, separating human outcomes from mechanistic claims."
+      },
+      "vi": {
+        "label": "Dinh dưỡng",
+        "intro": "Thực phẩm, bổ sung và chuyển hóa; phân biệt kết quả ở người với giả thuyết cơ chế."
+      },
+      "zh": {
+        "label": "营养",
+        "intro": "食物、补充剂和代谢健康，区分人体结果与机制主张。"
+      },
+      "hi": {
+        "label": "पोषण",
+        "intro": "भोजन, पूरक और चयापचय; मानव परिणाम और तंत्र में अंतर।"
+      },
+      "es": {
+        "label": "Nutrición",
+        "intro": "Alimentos, suplementos y metabolismo; distinguir resultados humanos de mecanismos."
+      },
+      "ar": {
+        "label": "التغذية",
+        "intro": "الغذاء والمكملات والأيض مع تمييز النتائج البشرية عن الآليات."
+      },
+      "fr": {
+        "label": "Nutrition",
+        "intro": "Aliments, compléments et métabolisme ; distinguer résultats humains et mécanismes."
+      },
+      "bn": {
+        "label": "পুষ্টি",
+        "intro": "খাদ্য, সাপ্লিমেন্ট ও বিপাক; মানব ফল ও যান্ত্রিক দাবির পার্থক্য।"
+      },
+      "pt": {
+        "label": "Nutrição",
+        "intro": "Alimentos, suplementos e metabolismo; distinguir resultados humanos de mecanismos."
+      },
+      "id": {
+        "label": "Nutrisi",
+        "intro": "Makanan, suplemen, dan metabolisme; bedakan hasil manusia dari mekanisme."
+      },
+      "ur": {
+        "label": "غذائیت",
+        "intro": "غذا، سپلیمنٹ اور میٹابولزم؛ انسانی نتائج اور طریقہ کار کا فرق۔"
+      },
+      "ja": {
+        "label": "栄養",
+        "intro": "食品、サプリメント、代謝、人での結果と機序の区別。"
+      },
+      "ko": {
+        "label": "영양",
+        "intro": "식품, 보충제, 대사, 사람의 결과와 기전의 구분."
+      },
+      "th": {
+        "label": "โภชนาการ",
+        "intro": "อาหาร อาหารเสริม การเผาผลาญ และการแยกผลในมนุษย์จากกลไก"
+      },
+      "ms": {
+        "label": "Pemakanan",
+        "intro": "Makanan, suplemen dan metabolisme; bezakan hasil manusia daripada mekanisme."
+      },
+      "ru": {
+        "label": "Питание",
+        "intro": "Пища, добавки, обмен веществ; различие результатов у людей и механизмов."
+      },
+      "mr": {
+        "label": "पोषण",
+        "intro": "अन्न, पूरक, चयापचय; मानवी परिणाम आणि यंत्रणा यांतील फरक."
+      },
+      "fa": {
+        "label": "تغذیه",
+        "intro": "غذا، مکمل و سوخت‌وساز؛ تفکیک نتایج انسانی از ادعاهای سازوکار."
+      }
+    }
+  },
+  "longevity": {
+    "category": "life",
+    "copy": {
+      "en": {
+        "label": "Healthy aging",
+        "intro": "Aging, cognitive and cardiovascular outcomes, and the limits of lifespan claims."
+      },
+      "vi": {
+        "label": "Lão hóa khỏe mạnh",
+        "intro": "Lão hóa, sức khỏe não và tim mạch, cùng giới hạn của tuyên bố kéo dài tuổi thọ."
+      },
+      "zh": {
+        "label": "健康老龄化",
+        "intro": "衰老、认知与心血管结果及延寿主张的局限。"
+      },
+      "hi": {
+        "label": "स्वस्थ वृद्धावस्था",
+        "intro": "बुढ़ापा, संज्ञान और हृदय स्वास्थ्य; आयु संबंधी दावों की सीमाएँ।"
+      },
+      "es": {
+        "label": "Envejecimiento saludable",
+        "intro": "Envejecimiento, cognición, salud cardiovascular y límites de la longevidad."
+      },
+      "ar": {
+        "label": "الشيخوخة الصحية",
+        "intro": "الشيخوخة والإدراك وصحة القلب وحدود ادعاءات إطالة العمر."
+      },
+      "fr": {
+        "label": "Vieillissement en santé",
+        "intro": "Vieillissement, cognition, santé cardiovasculaire et limites des promesses de longévité."
+      },
+      "bn": {
+        "label": "সুস্থ বার্ধক্য",
+        "intro": "বার্ধক্য, মস্তিষ্ক ও হৃদ্‌স্বাস্থ্য এবং দীর্ঘায়ুর দাবির সীমা।"
+      },
+      "pt": {
+        "label": "Envelhecimento saudável",
+        "intro": "Envelhecimento, cognição, saúde cardiovascular e limites da longevidade."
+      },
+      "id": {
+        "label": "Penuaan sehat",
+        "intro": "Penuaan, kognisi, kesehatan kardiovaskular, dan batas klaim umur panjang."
+      },
+      "ur": {
+        "label": "صحت مند بڑھاپا",
+        "intro": "عمر رسیدگی، ذہنی و قلبی صحت اور طول عمر کے دعووں کی حدود۔"
+      },
+      "ja": {
+        "label": "健康な加齢",
+        "intro": "加齢、認知・心血管の健康、寿命に関する主張の限界。"
+      },
+      "ko": {
+        "label": "건강한 노화",
+        "intro": "노화, 인지·심혈관 건강, 수명 연장 주장의 한계."
+      },
+      "th": {
+        "label": "สูงวัยอย่างมีสุขภาพ",
+        "intro": "ความชรา สุขภาพสมองและหัวใจ และข้อจำกัดของคำกล่าวเรื่องอายุยืน"
+      },
+      "ms": {
+        "label": "Penuaan sihat",
+        "intro": "Penuaan, kognisi, kesihatan kardiovaskular dan batas dakwaan umur panjang."
+      },
+      "ru": {
+        "label": "Здоровое старение",
+        "intro": "Старение, когнитивное и сердечное здоровье, границы обещаний долголетия."
+      },
+      "mr": {
+        "label": "निरोगी वृद्धत्व",
+        "intro": "वृद्धत्व, संज्ञान, हृदयाचे आरोग्य आणि आयुष्यवाढीच्या दाव्यांच्या मर्यादा."
+      },
+      "fa": {
+        "label": "سالمندی سالم",
+        "intro": "سالمندی، شناخت، سلامت قلب و محدودیت ادعاهای طول عمر."
+      }
+    }
+  },
+  "psychology": {
+    "category": "life",
+    "copy": {
+      "en": {
+        "label": "Psychology",
+        "intro": "Emotion, cognition, motivation and the limits of explanations of human behavior."
+      },
+      "vi": {
+        "label": "Tâm lý học",
+        "intro": "Cảm xúc, nhận thức, động lực và giới hạn của cách giải thích hành vi."
+      },
+      "zh": {
+        "label": "心理学",
+        "intro": "情绪、认知、动机以及解释人类行为的局限。"
+      },
+      "hi": {
+        "label": "मनोविज्ञान",
+        "intro": "भावना, संज्ञान, प्रेरणा और व्यवहार की व्याख्या की सीमाएँ।"
+      },
+      "es": {
+        "label": "Psicología",
+        "intro": "Emoción, cognición, motivación y límites de las explicaciones del comportamiento."
+      },
+      "ar": {
+        "label": "علم النفس",
+        "intro": "العاطفة والإدراك والدافعية وحدود تفسير السلوك."
+      },
+      "fr": {
+        "label": "Psychologie",
+        "intro": "Émotion, cognition, motivation et limites des explications du comportement."
+      },
+      "bn": {
+        "label": "মনোবিজ্ঞান",
+        "intro": "আবেগ, চিন্তা, প্রেরণা ও আচরণ ব্যাখ্যার সীমা।"
+      },
+      "pt": {
+        "label": "Psicologia",
+        "intro": "Emoção, cognição, motivação e limites das explicações do comportamento."
+      },
+      "id": {
+        "label": "Psikologi",
+        "intro": "Emosi, kognisi, motivasi, dan batas penjelasan perilaku."
+      },
+      "ur": {
+        "label": "نفسیات",
+        "intro": "جذبات، ادراک، تحریک اور رویے کی وضاحت کی حدود۔"
+      },
+      "ja": {
+        "label": "心理学",
+        "intro": "感情、認知、動機づけ、人間行動の説明の限界。"
+      },
+      "ko": {
+        "label": "심리학",
+        "intro": "감정, 인지, 동기, 인간 행동 설명의 한계."
+      },
+      "th": {
+        "label": "จิตวิทยา",
+        "intro": "อารมณ์ การรู้คิด แรงจูงใจ และขอบเขตของคำอธิบายพฤติกรรม"
+      },
+      "ms": {
+        "label": "Psikologi",
+        "intro": "Emosi, kognisi, motivasi dan batas penjelasan tingkah laku."
+      },
+      "ru": {
+        "label": "Психология",
+        "intro": "Эмоции, познание, мотивация и пределы объяснений поведения."
+      },
+      "mr": {
+        "label": "मानसशास्त्र",
+        "intro": "भावना, संज्ञान, प्रेरणा आणि वर्तनाच्या स्पष्टीकरणाच्या मर्यादा."
+      },
+      "fa": {
+        "label": "روان‌شناسی",
+        "intro": "هیجان، شناخت، انگیزه و محدودیت توضیح رفتار انسان."
+      }
+    }
+  },
+  "learning": {
+    "category": "life",
+    "copy": {
+      "en": {
+        "label": "Learning",
+        "intro": "Curiosity, deliberate practice, feedback and the conditions that make knowledge useful."
+      },
+      "vi": {
+        "label": "Học tập",
+        "intro": "Tò mò, luyện tập có chủ đích, phản hồi và điều kiện để kiến thức có ích."
+      },
+      "zh": {
+        "label": "学习",
+        "intro": "好奇心、刻意练习、反馈与知识变得有用的条件。"
+      },
+      "hi": {
+        "label": "सीखना",
+        "intro": "जिज्ञासा, उद्देश्यपूर्ण अभ्यास, प्रतिक्रिया और उपयोगी ज्ञान की स्थितियाँ।"
+      },
+      "es": {
+        "label": "Aprendizaje",
+        "intro": "Curiosidad, práctica deliberada, feedback y condiciones del conocimiento útil."
+      },
+      "ar": {
+        "label": "التعلم",
+        "intro": "الفضول والممارسة المتعمدة والتغذية الراجعة وظروف المعرفة النافعة."
+      },
+      "fr": {
+        "label": "Apprentissage",
+        "intro": "Curiosité, pratique délibérée, retours et conditions d’un savoir utile."
+      },
+      "bn": {
+        "label": "শেখা",
+        "intro": "কৌতূহল, লক্ষ্যভিত্তিক অনুশীলন, প্রতিক্রিয়া ও জ্ঞানের উপযোগিতা।"
+      },
+      "pt": {
+        "label": "Aprendizagem",
+        "intro": "Curiosidade, prática deliberada, feedback e condições do conhecimento útil."
+      },
+      "id": {
+        "label": "Pembelajaran",
+        "intro": "Rasa ingin tahu, latihan terarah, umpan balik, dan pengetahuan berguna."
+      },
+      "ur": {
+        "label": "سیکھنا",
+        "intro": "تجسس، بامقصد مشق، فیڈبیک اور مفید علم کے حالات۔"
+      },
+      "ja": {
+        "label": "学び",
+        "intro": "好奇心、意図的練習、フィードバック、知識を生かす条件。"
+      },
+      "ko": {
+        "label": "학습",
+        "intro": "호기심, 의도적 연습, 피드백, 지식이 유용해지는 조건."
+      },
+      "th": {
+        "label": "การเรียนรู้",
+        "intro": "ความใฝ่รู้ การฝึกอย่างมีเป้าหมาย ข้อมูลย้อนกลับ และการใช้ความรู้"
+      },
+      "ms": {
+        "label": "Pembelajaran",
+        "intro": "Rasa ingin tahu, latihan terancang, maklum balas dan ilmu berguna."
+      },
+      "ru": {
+        "label": "Обучение",
+        "intro": "Любознательность, целенаправленная практика, обратная связь и применение знаний."
+      },
+      "mr": {
+        "label": "शिकणे",
+        "intro": "जिज्ञासा, हेतुपूर्ण सराव, अभिप्राय आणि ज्ञान उपयोगी होण्याच्या अटी."
+      },
+      "fa": {
+        "label": "یادگیری",
+        "intro": "کنجکاوی، تمرین هدفمند، بازخورد و شرایط کاربرد دانش."
+      }
+    }
+  },
+  "attention": {
+    "category": "life",
+    "copy": {
+      "en": {
+        "label": "Attention & focus",
+        "intro": "Protecting concentration, examining distraction and choosing where limited attention goes."
+      },
+      "vi": {
+        "label": "Chú ý và tập trung",
+        "intro": "Bảo vệ tập trung, hiểu xao nhãng và chọn nơi dành sự chú ý hữu hạn."
+      },
+      "zh": {
+        "label": "注意力与专注",
+        "intro": "保护专注、研究分心并选择有限注意力的去向。"
+      },
+      "hi": {
+        "label": "ध्यान और एकाग्रता",
+        "intro": "एकाग्रता बचाना, भटकाव समझना और सीमित ध्यान चुनना।"
+      },
+      "es": {
+        "label": "Atención y concentración",
+        "intro": "Proteger la concentración, entender distracciones y elegir dónde atender."
+      },
+      "ar": {
+        "label": "الانتباه والتركيز",
+        "intro": "حماية التركيز وفهم التشتت واختيار موضع الانتباه المحدود."
+      },
+      "fr": {
+        "label": "Attention et concentration",
+        "intro": "Protéger la concentration, comprendre les distractions et choisir son attention."
+      },
+      "bn": {
+        "label": "মনোযোগ ও একাগ্রতা",
+        "intro": "মনোযোগ রক্ষা, বিভ্রান্তি বোঝা ও সীমিত মনোযোগের ব্যবহার।"
+      },
+      "pt": {
+        "label": "Atenção e foco",
+        "intro": "Proteger a concentração, compreender distrações e escolher onde focar."
+      },
+      "id": {
+        "label": "Perhatian dan fokus",
+        "intro": "Melindungi konsentrasi, memahami gangguan, dan memilih fokus."
+      },
+      "ur": {
+        "label": "توجہ اور ارتکاز",
+        "intro": "ارتکاز محفوظ رکھنا، خلفشار سمجھنا اور توجہ کی سمت چننا۔"
+      },
+      "ja": {
+        "label": "注意と集中",
+        "intro": "集中を守り、気の散り方を理解し、注意の向け先を選ぶ。"
+      },
+      "ko": {
+        "label": "주의와 집중",
+        "intro": "집중을 보호하고 산만함을 이해하며 주의의 방향을 선택하기."
+      },
+      "th": {
+        "label": "ความสนใจและสมาธิ",
+        "intro": "รักษาสมาธิ เข้าใจสิ่งรบกวน และเลือกว่าจะใส่ใจอะไร"
+      },
+      "ms": {
+        "label": "Perhatian dan fokus",
+        "intro": "Melindungi tumpuan, memahami gangguan dan memilih perhatian."
+      },
+      "ru": {
+        "label": "Внимание и концентрация",
+        "intro": "Защита концентрации, понимание отвлечения и выбор объекта внимания."
+      },
+      "mr": {
+        "label": "लक्ष आणि एकाग्रता",
+        "intro": "एकाग्रता जपणे, विचलन समजणे आणि लक्ष कुठे द्यावे हे निवडणे."
+      },
+      "fa": {
+        "label": "توجه و تمرکز",
+        "intro": "حفظ تمرکز، فهم حواس‌پرتی و انتخاب جهت توجه محدود."
+      }
+    }
+  },
+  "habits": {
+    "category": "life",
+    "copy": {
+      "en": {
+        "label": "Habits & action",
+        "intro": "Changing behavior through small actions, environmental conditions and observable feedback."
+      },
+      "vi": {
+        "label": "Thói quen và hành động",
+        "intro": "Thay đổi hành vi qua hành động nhỏ, điều kiện môi trường và phản hồi quan sát được."
+      },
+      "zh": {
+        "label": "习惯与行动",
+        "intro": "通过小行动、环境条件和可观察反馈改变行为。"
+      },
+      "hi": {
+        "label": "आदतें और कार्रवाई",
+        "intro": "छोटे कदम, वातावरण और दिखाई देने वाली प्रतिक्रिया से व्यवहार बदलना।"
+      },
+      "es": {
+        "label": "Hábitos y acción",
+        "intro": "Cambiar conductas mediante pasos pequeños, entorno y feedback observable."
+      },
+      "ar": {
+        "label": "العادات والعمل",
+        "intro": "تغيير السلوك بخطوات صغيرة وظروف البيئة والتغذية الراجعة الملحوظة."
+      },
+      "fr": {
+        "label": "Habitudes et action",
+        "intro": "Changer le comportement par petits actes, environnement et retours observables."
+      },
+      "bn": {
+        "label": "অভ্যাস ও কাজ",
+        "intro": "ছোট কাজ, পরিবেশ ও পর্যবেক্ষণযোগ্য প্রতিক্রিয়ায় আচরণ বদলানো।"
+      },
+      "pt": {
+        "label": "Hábitos e ação",
+        "intro": "Mudar o comportamento com pequenos passos, ambiente e feedback observável."
+      },
+      "id": {
+        "label": "Kebiasaan dan tindakan",
+        "intro": "Mengubah perilaku lewat langkah kecil, lingkungan, dan umpan balik nyata."
+      },
+      "ur": {
+        "label": "عادات اور عمل",
+        "intro": "چھوٹے قدم، ماحول اور مشاہدے کے قابل فیڈبیک سے رویہ بدلنا۔"
+      },
+      "ja": {
+        "label": "習慣と行動",
+        "intro": "小さな行動、環境条件、観察できる結果による行動変容。"
+      },
+      "ko": {
+        "label": "습관과 행동",
+        "intro": "작은 행동, 환경 조건, 관찰 가능한 피드백으로 행동 바꾸기."
+      },
+      "th": {
+        "label": "นิสัยและการลงมือทำ",
+        "intro": "เปลี่ยนพฤติกรรมด้วยการกระทำเล็ก ๆ สภาพแวดล้อม และผลที่สังเกตได้"
+      },
+      "ms": {
+        "label": "Tabiat dan tindakan",
+        "intro": "Mengubah tingkah laku melalui langkah kecil, persekitaran dan maklum balas."
+      },
+      "ru": {
+        "label": "Привычки и действие",
+        "intro": "Изменение поведения малыми шагами, средой и наблюдаемой обратной связью."
+      },
+      "mr": {
+        "label": "सवयी आणि कृती",
+        "intro": "छोटी कृती, वातावरण आणि निरीक्षणयोग्य अभिप्रायातून वर्तन बदलणे."
+      },
+      "fa": {
+        "label": "عادت‌ها و عمل",
+        "intro": "تغییر رفتار با گام کوچک، محیط و بازخورد مشاهده‌پذیر."
+      }
+    }
+  },
+  "critical-thinking": {
+    "category": "life",
+    "copy": {
+      "en": {
+        "label": "Critical thinking",
+        "intro": "Checking sources, distinguishing evidence from inference and looking for counterexamples."
+      },
+      "vi": {
+        "label": "Tư duy phản biện",
+        "intro": "Kiểm tra nguồn, phân biệt bằng chứng với suy luận và tìm phản ví dụ."
+      },
+      "zh": {
+        "label": "批判性思维",
+        "intro": "核查来源、区分证据与推断并寻找反例。"
+      },
+      "hi": {
+        "label": "आलोचनात्मक सोच",
+        "intro": "स्रोत जाँचना, प्रमाण और अनुमान अलग करना, प्रतिउदाहरण ढूँढ़ना।"
+      },
+      "es": {
+        "label": "Pensamiento crítico",
+        "intro": "Comprobar fuentes, separar evidencia e inferencia y buscar contraejemplos."
+      },
+      "ar": {
+        "label": "التفكير النقدي",
+        "intro": "فحص المصادر والتمييز بين الأدلة والاستنتاج والبحث عن أمثلة مضادة."
+      },
+      "fr": {
+        "label": "Esprit critique",
+        "intro": "Vérifier les sources, distinguer preuves et inférences, chercher des contre-exemples."
+      },
+      "bn": {
+        "label": "সমালোচনামূলক চিন্তা",
+        "intro": "উৎস যাচাই, প্রমাণ ও অনুমান পৃথক করা এবং বিপরীত উদাহরণ খোঁজা।"
+      },
+      "pt": {
+        "label": "Pensamento crítico",
+        "intro": "Verificar fontes, separar evidências de inferências e buscar contraexemplos."
+      },
+      "id": {
+        "label": "Berpikir kritis",
+        "intro": "Memeriksa sumber, membedakan bukti dan inferensi, mencari contoh tandingan."
+      },
+      "ur": {
+        "label": "تنقیدی سوچ",
+        "intro": "ذرائع کی جانچ، شواہد اور استنباط کا فرق، مخالف مثالیں۔"
+      },
+      "ja": {
+        "label": "批判的思考",
+        "intro": "出典の確認、証拠と推論の区別、反例の探索。"
+      },
+      "ko": {
+        "label": "비판적 사고",
+        "intro": "출처 확인, 증거와 추론의 구분, 반례 찾기."
+      },
+      "th": {
+        "label": "การคิดเชิงวิพากษ์",
+        "intro": "ตรวจสอบแหล่งข้อมูล แยกหลักฐานจากข้ออนุมาน และหาเหตุการณ์โต้แย้ง"
+      },
+      "ms": {
+        "label": "Pemikiran kritis",
+        "intro": "Semak sumber, bezakan bukti dan inferens, cari contoh balas."
+      },
+      "ru": {
+        "label": "Критическое мышление",
+        "intro": "Проверка источников, различие доказательств и выводов, поиск контрпримеров."
+      },
+      "mr": {
+        "label": "चिकित्सक विचार",
+        "intro": "स्रोत तपासणे, पुरावा व अनुमान वेगळे करणे आणि प्रतिउदाहरणे शोधणे."
+      },
+      "fa": {
+        "label": "تفکر انتقادی",
+        "intro": "بررسی منابع، تفکیک شواهد از استنباط و جست‌وجوی مثال نقض."
+      }
+    }
+  },
+  "arts-culture": {
+    "category": "life",
+    "copy": {
+      "en": {
+        "label": "Arts & culture",
+        "intro": "What literature, music, films, travel and cultural history can help us notice."
+      },
+      "vi": {
+        "label": "Nghệ thuật và văn hóa",
+        "intro": "Văn chương, âm nhạc, điện ảnh, du lịch và lịch sử văn hóa giúp ta nhìn thấy điều gì."
+      },
+      "zh": {
+        "label": "艺术与文化",
+        "intro": "文学、音乐、电影、旅行和文化史让我们看见什么。"
+      },
+      "hi": {
+        "label": "कला और संस्कृति",
+        "intro": "साहित्य, संगीत, फिल्म, यात्रा और सांस्कृतिक इतिहास से क्या देखना सीखें।"
+      },
+      "es": {
+        "label": "Arte y cultura",
+        "intro": "Lo que literatura, música, cine, viajes e historia cultural nos ayudan a observar."
+      },
+      "ar": {
+        "label": "الفن والثقافة",
+        "intro": "ما يساعدنا الأدب والموسيقى والسينما والسفر والتاريخ الثقافي على ملاحظته."
+      },
+      "fr": {
+        "label": "Arts et culture",
+        "intro": "Ce que littérature, musique, cinéma, voyage et histoire nous aident à remarquer."
+      },
+      "bn": {
+        "label": "শিল্প ও সংস্কৃতি",
+        "intro": "সাহিত্য, সঙ্গীত, চলচ্চিত্র, ভ্রমণ ও ইতিহাস আমাদের কী দেখতে শেখায়।"
+      },
+      "pt": {
+        "label": "Arte e cultura",
+        "intro": "O que literatura, música, cinema, viagens e história nos ajudam a perceber."
+      },
+      "id": {
+        "label": "Seni dan budaya",
+        "intro": "Hal yang dapat kita sadari melalui sastra, musik, film, perjalanan, dan sejarah."
+      },
+      "ur": {
+        "label": "فن اور ثقافت",
+        "intro": "ادب، موسیقی، فلم، سفر اور ثقافتی تاریخ سے کیا دیکھنا سیکھیں۔"
+      },
+      "ja": {
+        "label": "芸術と文化",
+        "intro": "文学、音楽、映画、旅、文化史から何に気づけるか。"
+      },
+      "ko": {
+        "label": "예술과 문화",
+        "intro": "문학, 음악, 영화, 여행, 문화사가 보여 주는 것."
+      },
+      "th": {
+        "label": "ศิลปะและวัฒนธรรม",
+        "intro": "สิ่งที่วรรณกรรม ดนตรี ภาพยนตร์ การเดินทาง และประวัติศาสตร์ช่วยให้สังเกต"
+      },
+      "ms": {
+        "label": "Seni dan budaya",
+        "intro": "Perkara yang sastera, muzik, filem, perjalanan dan sejarah bantu kita lihat."
+      },
+      "ru": {
+        "label": "Искусство и культура",
+        "intro": "Что литература, музыка, кино, путешествия и история помогают замечать."
+      },
+      "mr": {
+        "label": "कला आणि संस्कृती",
+        "intro": "साहित्य, संगीत, चित्रपट, प्रवास आणि इतिहासातून काय लक्षात येते."
+      },
+      "fa": {
+        "label": "هنر و فرهنگ",
+        "intro": "آنچه ادبیات، موسیقی، سینما، سفر و تاریخ به ما می‌آموزند ببینیم."
+      }
+    }
+  },
+  "relationships": {
+    "category": "life",
+    "copy": {
+      "en": {
+        "label": "Relationships",
+        "intro": "Communication, friendship, family obligations and boundaries that preserve mutual respect."
+      },
+      "vi": {
+        "label": "Các mối quan hệ",
+        "intro": "Giao tiếp, tình bạn, trách nhiệm gia đình và ranh giới giữ sự tôn trọng."
+      },
+      "zh": {
+        "label": "人际关系",
+        "intro": "沟通、友谊、家庭责任与维护相互尊重的边界。"
+      },
+      "hi": {
+        "label": "रिश्ते",
+        "intro": "संवाद, मित्रता, पारिवारिक जिम्मेदारियाँ और सम्मानजनक सीमाएँ।"
+      },
+      "es": {
+        "label": "Relaciones",
+        "intro": "Comunicación, amistad, obligaciones familiares y límites respetuosos."
+      },
+      "ar": {
+        "label": "العلاقات",
+        "intro": "التواصل والصداقة والمسؤوليات الأسرية والحدود القائمة على الاحترام."
+      },
+      "fr": {
+        "label": "Relations",
+        "intro": "Communication, amitié, responsabilités familiales et limites respectueuses."
+      },
+      "bn": {
+        "label": "সম্পর্ক",
+        "intro": "যোগাযোগ, বন্ধুত্ব, পারিবারিক দায়িত্ব ও সম্মানজনক সীমানা।"
+      },
+      "pt": {
+        "label": "Relacionamentos",
+        "intro": "Comunicação, amizade, responsabilidades familiares e limites respeitosos."
+      },
+      "id": {
+        "label": "Hubungan",
+        "intro": "Komunikasi, persahabatan, tanggung jawab keluarga, dan batas yang saling menghormati."
+      },
+      "ur": {
+        "label": "رشتے",
+        "intro": "گفتگو، دوستی، خاندانی ذمہ داریاں اور باہمی احترام کی حدود۔"
+      },
+      "ja": {
+        "label": "人間関係",
+        "intro": "コミュニケーション、友情、家族の責任、尊重を保つ境界。"
+      },
+      "ko": {
+        "label": "관계",
+        "intro": "소통, 우정, 가족의 책임, 상호 존중을 지키는 경계."
+      },
+      "th": {
+        "label": "ความสัมพันธ์",
+        "intro": "การสื่อสาร มิตรภาพ หน้าที่ครอบครัว และขอบเขตที่เคารพกัน"
+      },
+      "ms": {
+        "label": "Hubungan",
+        "intro": "Komunikasi, persahabatan, tanggungjawab keluarga dan batas hormat."
+      },
+      "ru": {
+        "label": "Отношения",
+        "intro": "Общение, дружба, семейные обязанности и уважительные границы."
+      },
+      "mr": {
+        "label": "नातेसंबंध",
+        "intro": "संवाद, मैत्री, कौटुंबिक जबाबदाऱ्या आणि परस्पर आदराच्या सीमा."
+      },
+      "fa": {
+        "label": "روابط",
+        "intro": "ارتباط، دوستی، مسئولیت خانوادگی و مرزهای همراه با احترام."
+      }
+    }
+  },
+  "buddhism": {
+    "category": "practice",
+    "copy": {
+      "en": {
+        "label": "Buddhist philosophy",
+        "intro": "Early Buddhist teachings, textual sources and how their distinctions apply to ordinary life."
+      },
+      "vi": {
+        "label": "Phật học",
+        "intro": "Giáo lý Phật giáo sơ kỳ, nguồn kinh điển và cách vận dụng những phân biệt quan trọng vào đời sống."
+      },
+      "zh": {
+        "label": "佛教思想",
+        "intro": "早期佛教教义、经典来源及其在日常生活中的运用。"
+      },
+      "hi": {
+        "label": "बौद्ध दर्शन",
+        "intro": "प्रारंभिक बौद्ध शिक्षाएँ, ग्रंथ और जीवन में उनके भेदों का प्रयोग।"
+      },
+      "es": {
+        "label": "Filosofía budista",
+        "intro": "Enseñanzas tempranas, fuentes textuales y aplicación a la vida cotidiana."
+      },
+      "ar": {
+        "label": "الفلسفة البوذية",
+        "intro": "التعاليم المبكرة والمصادر النصية وتطبيق التمييزات في الحياة اليومية."
+      },
+      "fr": {
+        "label": "Philosophie bouddhiste",
+        "intro": "Enseignements anciens, textes et distinctions dans la vie ordinaire."
+      },
+      "bn": {
+        "label": "বৌদ্ধ দর্শন",
+        "intro": "প্রাথমিক বৌদ্ধ শিক্ষা, গ্রন্থ ও দৈনন্দিন জীবনে প্রয়োগ।"
+      },
+      "pt": {
+        "label": "Filosofia budista",
+        "intro": "Ensinamentos antigos, fontes textuais e aplicação à vida cotidiana."
+      },
+      "id": {
+        "label": "Filsafat Buddhis",
+        "intro": "Ajaran awal, sumber teks, dan penerapannya dalam kehidupan sehari-hari."
+      },
+      "ur": {
+        "label": "بدھ فلسفہ",
+        "intro": "ابتدائی بدھ تعلیمات، متون اور روزمرہ زندگی میں ان کا اطلاق۔"
+      },
+      "ja": {
+        "label": "仏教思想",
+        "intro": "初期仏教の教え、経典、日常生活に生かす区別。"
+      },
+      "ko": {
+        "label": "불교 철학",
+        "intro": "초기 불교의 가르침, 경전, 일상에 적용하는 구분."
+      },
+      "th": {
+        "label": "พุทธปรัชญา",
+        "intro": "คำสอนพุทธยุคแรก แหล่งพระสูตร และการประยุกต์ในชีวิตประจำวัน"
+      },
+      "ms": {
+        "label": "Falsafah Buddha",
+        "intro": "Ajaran awal, sumber teks dan penerapan dalam kehidupan harian."
+      },
+      "ru": {
+        "label": "Буддийская философия",
+        "intro": "Ранние учения, тексты и их применение в повседневной жизни."
+      },
+      "mr": {
+        "label": "बौद्ध तत्त्वज्ञान",
+        "intro": "प्रारंभिक बौद्ध शिकवण, ग्रंथ आणि दैनंदिन जीवनातील उपयोग."
+      },
+      "fa": {
+        "label": "فلسفهٔ بودایی",
+        "intro": "آموزه‌های نخستین، منابع متنی و کاربرد تمایزها در زندگی روزمره."
+      }
+    }
+  },
+  "mindfulness": {
+    "category": "practice",
+    "copy": {
+      "en": {
+        "label": "Mindfulness",
+        "intro": "Noticing thoughts, feelings and experience without automatically identifying with them."
+      },
+      "vi": {
+        "label": "Chánh niệm",
+        "intro": "Nhận biết suy nghĩ, cảm xúc và trải nghiệm mà không đồng nhất mình với chúng."
+      },
+      "zh": {
+        "label": "正念",
+        "intro": "觉察思想、感受和经验，而不自动认同它们。"
+      },
+      "hi": {
+        "label": "सचेतनता",
+        "intro": "विचारों, भावनाओं और अनुभव को बिना उनसे तादात्म्य के देखना।"
+      },
+      "es": {
+        "label": "Atención plena",
+        "intro": "Observar pensamientos, emociones y experiencia sin identificarse automáticamente."
+      },
+      "ar": {
+        "label": "اليقظة الذهنية",
+        "intro": "ملاحظة الأفكار والمشاعر والخبرة دون التماهي التلقائي معها."
+      },
+      "fr": {
+        "label": "Pleine conscience",
+        "intro": "Observer pensées, émotions et expérience sans s’y identifier automatiquement."
+      },
+      "bn": {
+        "label": "সচেতন মনন",
+        "intro": "চিন্তা, অনুভূতি ও অভিজ্ঞতাকে স্বয়ংক্রিয়ভাবে নিজের পরিচয় না বানিয়ে দেখা।"
+      },
+      "pt": {
+        "label": "Atenção plena",
+        "intro": "Observar pensamentos, emoções e experiência sem se identificar automaticamente."
+      },
+      "id": {
+        "label": "Kesadaran penuh",
+        "intro": "Mengamati pikiran, perasaan, dan pengalaman tanpa langsung mengidentifikasi diri."
+      },
+      "ur": {
+        "label": "ذہنی آگہی",
+        "intro": "خیالات، احساسات اور تجربے کو خود سے لازماً وابستہ کیے بغیر دیکھنا۔"
+      },
+      "ja": {
+        "label": "マインドフルネス",
+        "intro": "思考、感情、経験に気づき、反射的に同一視しない。"
+      },
+      "ko": {
+        "label": "마음챙김",
+        "intro": "생각, 감정, 경험을 알아차리되 자동으로 동일시하지 않기."
+      },
+      "th": {
+        "label": "สติ",
+        "intro": "สังเกตความคิด ความรู้สึก และประสบการณ์โดยไม่ยึดว่าเป็นตัวเราโดยอัตโนมัติ"
+      },
+      "ms": {
+        "label": "Kesedaran penuh",
+        "intro": "Memerhatikan fikiran, emosi dan pengalaman tanpa menyamakannya dengan diri."
+      },
+      "ru": {
+        "label": "Осознанность",
+        "intro": "Наблюдение мыслей, чувств и опыта без автоматического отождествления."
+      },
+      "mr": {
+        "label": "सजगता",
+        "intro": "विचार, भावना आणि अनुभवाशी आपोआप तादात्म्य न साधता पाहणे."
+      },
+      "fa": {
+        "label": "ذهن‌آگاهی",
+        "intro": "دیدن فکر، احساس و تجربه بدون همانندسازی خودکار با آن‌ها."
+      }
+    }
+  },
+  "meditation": {
+    "category": "practice",
+    "copy": {
+      "en": {
+        "label": "Meditation",
+        "intro": "Quiet attention, investigation and the conditions for sustained contemplative practice."
+      },
+      "vi": {
+        "label": "Thiền tập",
+        "intro": "Chú ý tĩnh lặng, quán sát và điều kiện duy trì thực hành thiền."
+      },
+      "zh": {
+        "label": "禅修",
+        "intro": "安静的注意、观察以及持续修习的条件。"
+      },
+      "hi": {
+        "label": "ध्यान साधना",
+        "intro": "शांत ध्यान, निरीक्षण और निरंतर साधना की परिस्थितियाँ।"
+      },
+      "es": {
+        "label": "Meditación",
+        "intro": "Atención serena, investigación y condiciones de práctica contemplativa."
+      },
+      "ar": {
+        "label": "التأمل",
+        "intro": "الانتباه الهادئ والاستقصاء وظروف الممارسة التأملية المستمرة."
+      },
+      "fr": {
+        "label": "Méditation",
+        "intro": "Attention calme, investigation et conditions d’une pratique durable."
+      },
+      "bn": {
+        "label": "ধ্যান",
+        "intro": "শান্ত মনোযোগ, অনুসন্ধান ও ধারাবাহিক অনুশীলনের শর্ত।"
+      },
+      "pt": {
+        "label": "Meditação",
+        "intro": "Atenção tranquila, investigação e condições de prática contínua."
+      },
+      "id": {
+        "label": "Meditasi",
+        "intro": "Perhatian tenang, penyelidikan, dan kondisi latihan kontemplatif."
+      },
+      "ur": {
+        "label": "مراقبہ",
+        "intro": "پرسکون توجہ، مشاہدہ اور مسلسل مشق کے حالات۔"
+      },
+      "ja": {
+        "label": "瞑想",
+        "intro": "静かな注意、観察、継続する実践の条件。"
+      },
+      "ko": {
+        "label": "명상",
+        "intro": "고요한 주의, 관찰, 지속적인 수행의 조건."
+      },
+      "th": {
+        "label": "การภาวนา",
+        "intro": "ความใส่ใจที่สงบ การพิจารณา และเงื่อนไขของการฝึกต่อเนื่อง"
+      },
+      "ms": {
+        "label": "Meditasi",
+        "intro": "Perhatian tenang, penyelidikan dan syarat amalan berterusan."
+      },
+      "ru": {
+        "label": "Медитация",
+        "intro": "Спокойное внимание, исследование опыта и условия устойчивой практики."
+      },
+      "mr": {
+        "label": "ध्यानसाधना",
+        "intro": "शांत लक्ष, निरीक्षण आणि सातत्यपूर्ण साधनेच्या अटी."
+      },
+      "fa": {
+        "label": "مراقبه",
+        "intro": "توجه آرام، بررسی تجربه و شرایط تمرین پایدار."
+      }
+    }
+  },
+  "non-attachment": {
+    "category": "practice",
+    "copy": {
+      "en": {
+        "label": "Non-attachment",
+        "intro": "Acting wholeheartedly without making outcomes, opinions or identity conditions for peace."
+      },
+      "vi": {
+        "label": "Không chấp thủ",
+        "intro": "Hành động hết lòng mà không biến kết quả, quan điểm hay bản sắc thành điều kiện an ổn."
+      },
+      "zh": {
+        "label": "不执著",
+        "intro": "全心行动，却不把结果、观点或身份当作安宁的条件。"
+      },
+      "hi": {
+        "label": "अनासक्ति",
+        "intro": "पूरे मन से काम, पर परिणाम, मत या पहचान को शांति की शर्त न बनाना।"
+      },
+      "es": {
+        "label": "Desapego",
+        "intro": "Actuar plenamente sin hacer del resultado, opinión o identidad una condición de paz."
+      },
+      "ar": {
+        "label": "عدم التعلق",
+        "intro": "العمل بإخلاص دون جعل النتائج أو الآراء أو الهوية شرطًا للسلام."
+      },
+      "fr": {
+        "label": "Non-attachement",
+        "intro": "Agir pleinement sans conditionner la paix aux résultats, opinions ou à l’identité."
+      },
+      "bn": {
+        "label": "অনাসক্তি",
+        "intro": "পূর্ণ আন্তরিকতায় কাজ, কিন্তু ফল, মত বা পরিচয়কে শান্তির শর্ত না বানানো।"
+      },
+      "pt": {
+        "label": "Desapego",
+        "intro": "Agir plenamente sem condicionar a paz a resultados, opiniões ou identidade."
+      },
+      "id": {
+        "label": "Ketidakmelekatan",
+        "intro": "Bertindak sepenuh hati tanpa menjadikan hasil, opini, atau identitas syarat kedamaian."
+      },
+      "ur": {
+        "label": "عدم وابستگی",
+        "intro": "دل سے عمل کرنا مگر نتیجہ، رائے یا شناخت کو سکون کی شرط نہ بنانا۔"
+      },
+      "ja": {
+        "label": "執着しないこと",
+        "intro": "全力で行動しながら、結果や意見、自己像を安らぎの条件にしない。"
+      },
+      "ko": {
+        "label": "비집착",
+        "intro": "온 힘을 다하되 결과, 의견, 정체성을 평온의 조건으로 삼지 않기."
+      },
+      "th": {
+        "label": "ความไม่ยึดติด",
+        "intro": "ลงมือทำเต็มใจโดยไม่ตั้งผลลัพธ์ ความเห็น หรืออัตลักษณ์เป็นเงื่อนไขของความสงบ"
+      },
+      "ms": {
+        "label": "Ketidakmelekatan",
+        "intro": "Bertindak sepenuh hati tanpa menjadikan hasil, pendapat atau identiti syarat ketenangan."
+      },
+      "ru": {
+        "label": "Непривязанность",
+        "intro": "Действовать искренне, не делая результат, мнение или личность условием покоя."
+      },
+      "mr": {
+        "label": "अनासक्ती",
+        "intro": "पूर्ण मनाने कृती, पण परिणाम, मत किंवा ओळख शांततेची अट न बनवणे."
+      },
+      "fa": {
+        "label": "عدم دلبستگی",
+        "intro": "عمل تمام‌دلانه بدون مشروط کردن آرامش به نتیجه، نظر یا هویت."
+      }
+    }
+  },
+  "compassion": {
+    "category": "practice",
+    "copy": {
+      "en": {
+        "label": "Compassion",
+        "intro": "Responding to suffering with care while preserving honesty, agency and appropriate boundaries."
+      },
+      "vi": {
+        "label": "Lòng từ bi",
+        "intro": "Đáp lại khổ đau bằng sự chăm sóc nhưng giữ trung thực, tự chủ và ranh giới phù hợp."
+      },
+      "zh": {
+        "label": "慈悲",
+        "intro": "关怀苦难，同时保留诚实、自主性与适当界限。"
+      },
+      "hi": {
+        "label": "करुणा",
+        "intro": "दुख के प्रति देखभाल, साथ में ईमानदारी, स्वतंत्रता और उचित सीमाएँ।"
+      },
+      "es": {
+        "label": "Compasión",
+        "intro": "Responder al sufrimiento con cuidado, honestidad, autonomía y límites."
+      },
+      "ar": {
+        "label": "الرحمة",
+        "intro": "الاستجابة للمعاناة برعاية مع حفظ الصدق والاستقلال والحدود."
+      },
+      "fr": {
+        "label": "Compassion",
+        "intro": "Répondre à la souffrance avec soin, honnêteté, autonomie et limites."
+      },
+      "bn": {
+        "label": "করুণা",
+        "intro": "দুঃখে যত্নশীল সাড়া, সততা, স্বাধীনতা ও যথাযথ সীমানা।"
+      },
+      "pt": {
+        "label": "Compaixão",
+        "intro": "Responder ao sofrimento com cuidado, honestidade, autonomia e limites."
+      },
+      "id": {
+        "label": "Welas asih",
+        "intro": "Menanggapi penderitaan dengan perhatian, kejujuran, kemandirian, dan batas."
+      },
+      "ur": {
+        "label": "رحم دلی",
+        "intro": "تکلیف پر خیال سے جواب دینا، دیانت، اختیار اور مناسب حدود کے ساتھ۔"
+      },
+      "ja": {
+        "label": "慈悲",
+        "intro": "苦しみに配慮して応え、誠実さ、自律、適切な境界を保つ。"
+      },
+      "ko": {
+        "label": "자비",
+        "intro": "고통에 돌봄으로 응답하면서 정직, 자율성, 적절한 경계를 지키기."
+      },
+      "th": {
+        "label": "ความกรุณา",
+        "intro": "ตอบสนองต่อความทุกข์ด้วยความใส่ใจ ซื่อตรง เคารพอิสระ และรักษาขอบเขต"
+      },
+      "ms": {
+        "label": "Belas kasihan",
+        "intro": "Menangani penderitaan dengan prihatin, kejujuran, autonomi dan batas."
+      },
+      "ru": {
+        "label": "Сострадание",
+        "intro": "Забота о страдающих с сохранением честности, самостоятельности и границ."
+      },
+      "mr": {
+        "label": "करुणा",
+        "intro": "दुःखाला काळजीने प्रतिसाद देणे, प्रामाणिकपणा, स्वायत्तता व मर्यादा जपणे."
+      },
+      "fa": {
+        "label": "شفقت",
+        "intro": "پاسخ به رنج با مراقبت و حفظ صداقت، اختیار و مرزهای مناسب."
+      }
+    }
+  },
+  "impermanence": {
+    "category": "practice",
+    "copy": {
+      "en": {
+        "label": "Impermanence",
+        "intro": "Change, aging, death and the limits of treating possessions or identities as permanent."
+      },
+      "vi": {
+        "label": "Vô thường",
+        "intro": "Biến đổi, già yếu, cái chết và giới hạn của việc xem tài sản hay bản sắc là thường hằng."
+      },
+      "zh": {
+        "label": "无常",
+        "intro": "变化、衰老、死亡，以及把所有物或身份当永恒的局限。"
+      },
+      "hi": {
+        "label": "अनित्यता",
+        "intro": "परिवर्तन, बुढ़ापा, मृत्यु और संपत्ति या पहचान को स्थायी समझने की सीमा।"
+      },
+      "es": {
+        "label": "Impermanencia",
+        "intro": "Cambio, envejecimiento, muerte y límites de tratar posesiones o identidad como permanentes."
+      },
+      "ar": {
+        "label": "عدم الدوام",
+        "intro": "التغير والشيخوخة والموت وحدود اعتبار الممتلكات والهوية دائمة."
+      },
+      "fr": {
+        "label": "Impermanence",
+        "intro": "Changement, vieillissement, mort et limites de croire biens ou identité permanents."
+      },
+      "bn": {
+        "label": "অনিত্যতা",
+        "intro": "পরিবর্তন, বার্ধক্য, মৃত্যু ও সম্পদ বা পরিচয়কে স্থায়ী ভাবার সীমা।"
+      },
+      "pt": {
+        "label": "Impermanência",
+        "intro": "Mudança, envelhecimento, morte e limites de tratar posses ou identidade como permanentes."
+      },
+      "id": {
+        "label": "Ketidakkekalan",
+        "intro": "Perubahan, penuaan, kematian, dan batas menganggap kepemilikan atau identitas tetap."
+      },
+      "ur": {
+        "label": "ناپائیداری",
+        "intro": "تبدیلی، بڑھاپا، موت اور ملکیت یا شناخت کو مستقل سمجھنے کی حد۔"
+      },
+      "ja": {
+        "label": "無常",
+        "intro": "変化、老い、死、所有物や自己像を永続とみなす限界。"
+      },
+      "ko": {
+        "label": "무상",
+        "intro": "변화, 노화, 죽음, 소유와 정체성을 영원하다고 여기는 한계."
+      },
+      "th": {
+        "label": "อนิจจัง",
+        "intro": "ความเปลี่ยนแปลง ความแก่ ความตาย และข้อจำกัดของการมองทรัพย์สินหรือตัวตนว่าถาวร"
+      },
+      "ms": {
+        "label": "Ketidakkekalan",
+        "intro": "Perubahan, penuaan, kematian dan batas menganggap milikan atau identiti kekal."
+      },
+      "ru": {
+        "label": "Непостоянство",
+        "intro": "Перемены, старение, смерть и пределы представления собственности или личности вечными."
+      },
+      "mr": {
+        "label": "अनित्यता",
+        "intro": "बदल, वृद्धत्व, मृत्यू आणि मालकी किंवा ओळख कायम मानण्याची मर्यादा."
+      },
+      "fa": {
+        "label": "ناپایداری",
+        "intro": "تغییر، سالمندی، مرگ و محدودیت پنداشتن دارایی یا هویت به‌عنوان امر دائمی."
+      }
+    }
+  },
+  "meaning-contentment": {
+    "category": "practice",
+    "copy": {
+      "en": {
+        "label": "Meaning & contentment",
+        "intro": "What makes an ordinary life worthwhile, what is enough, and what success cannot replace."
+      },
+      "vi": {
+        "label": "Ý nghĩa và biết đủ",
+        "intro": "Điều làm đời sống bình thường đáng sống, thế nào là đủ và những gì thành công không thay thế được."
+      },
+      "zh": {
+        "label": "意义与知足",
+        "intro": "平凡生活为何值得过、何为足够、成功不能替代什么。"
+      },
+      "hi": {
+        "label": "अर्थ और संतोष",
+        "intro": "साधारण जीवन का मूल्य, पर्याप्तता और सफलता क्या नहीं बदल सकती।"
+      },
+      "es": {
+        "label": "Sentido y contentamiento",
+        "intro": "El valor de la vida ordinaria, lo suficiente y lo que el éxito no sustituye."
+      },
+      "ar": {
+        "label": "المعنى والقناعة",
+        "intro": "قيمة الحياة العادية وما يكفي وما لا يعوضه النجاح."
+      },
+      "fr": {
+        "label": "Sens et contentement",
+        "intro": "Valeur de la vie ordinaire, suffisance et ce que la réussite ne remplace pas."
+      },
+      "bn": {
+        "label": "অর্থ ও সন্তুষ্টি",
+        "intro": "সাধারণ জীবনের মূল্য, যথেষ্ট কী ও সাফল্য কিসের বিকল্প নয়।"
+      },
+      "pt": {
+        "label": "Sentido e contentamento",
+        "intro": "Valor da vida comum, o suficiente e o que o sucesso não substitui."
+      },
+      "id": {
+        "label": "Makna dan rasa cukup",
+        "intro": "Nilai kehidupan biasa, apa yang cukup, dan apa yang tidak tergantikan oleh sukses."
+      },
+      "ur": {
+        "label": "معنی اور قناعت",
+        "intro": "عام زندگی کی قدر، کافی کیا ہے اور کامیابی کس کا بدل نہیں۔"
+      },
+      "ja": {
+        "label": "意味と足ること",
+        "intro": "普通の日々の価値、何が十分か、成功で代替できないもの。"
+      },
+      "ko": {
+        "label": "의미와 만족",
+        "intro": "평범한 삶의 가치, 충분함, 성공이 대체하지 못하는 것."
+      },
+      "th": {
+        "label": "ความหมายและความพอใจ",
+        "intro": "คุณค่าของชีวิตธรรมดา ความพอดี และสิ่งที่ความสำเร็จทดแทนไม่ได้"
+      },
+      "ms": {
+        "label": "Makna dan rasa cukup",
+        "intro": "Nilai hidup biasa, apa yang memadai dan apa yang kejayaan tidak gantikan."
+      },
+      "ru": {
+        "label": "Смысл и довольство",
+        "intro": "Ценность обычной жизни, мера достаточного и незаменимое успехом."
+      },
+      "mr": {
+        "label": "अर्थ आणि समाधान",
+        "intro": "सामान्य जीवनाचे मूल्य, पुरेसे काय आणि यश कशाची जागा घेऊ शकत नाही."
+      },
+      "fa": {
+        "label": "معنا و قناعت",
+        "intro": "ارزش زندگی معمولی، حد کافی و آنچه موفقیت جایگزین نمی‌کند."
+      }
+    }
+  },
+  "consciousness": {
+    "category": "practice",
+    "copy": {
+      "en": {
+        "label": "Consciousness & self",
+        "intro": "Experience, identity, neuroscience and philosophical or Buddhist accounts of the self."
+      },
+      "vi": {
+        "label": "Ý thức và cái tôi",
+        "intro": "Trải nghiệm, bản sắc, khoa học thần kinh và các quan niệm triết học hay Phật học về cái tôi."
+      },
+      "zh": {
+        "label": "意识与自我",
+        "intro": "经验、身份、神经科学及哲学或佛教的自我观。"
+      },
+      "hi": {
+        "label": "चेतना और स्व",
+        "intro": "अनुभव, पहचान, तंत्रिका विज्ञान और आत्म के दार्शनिक या बौद्ध विचार।"
+      },
+      "es": {
+        "label": "Conciencia y yo",
+        "intro": "Experiencia, identidad, neurociencia y concepciones filosóficas o budistas del yo."
+      },
+      "ar": {
+        "label": "الوعي والذات",
+        "intro": "الخبرة والهوية وعلم الأعصاب وتصورات الذات الفلسفية والبوذية."
+      },
+      "fr": {
+        "label": "Conscience et soi",
+        "intro": "Expérience, identité, neurosciences et conceptions philosophiques ou bouddhistes du soi."
+      },
+      "bn": {
+        "label": "চেতনা ও আত্মপরিচয়",
+        "intro": "অভিজ্ঞতা, পরিচয়, স্নায়ুবিজ্ঞান ও আত্ম সম্পর্কে দার্শনিক বা বৌদ্ধ ধারণা।"
+      },
+      "pt": {
+        "label": "Consciência e eu",
+        "intro": "Experiência, identidade, neurociência e concepções filosóficas ou budistas do eu."
+      },
+      "id": {
+        "label": "Kesadaran dan diri",
+        "intro": "Pengalaman, identitas, ilmu saraf, dan pandangan filosofis atau Buddhis tentang diri."
+      },
+      "ur": {
+        "label": "شعور اور ذات",
+        "intro": "تجربہ، شناخت، اعصابی سائنس اور ذات کے فلسفیانہ یا بدھ تصورات۔"
+      },
+      "ja": {
+        "label": "意識と自己",
+        "intro": "経験、アイデンティティ、神経科学、哲学や仏教の自己観。"
+      },
+      "ko": {
+        "label": "의식과 자아",
+        "intro": "경험, 정체성, 신경과학, 자아에 관한 철학적·불교적 관점."
+      },
+      "th": {
+        "label": "จิตสำนึกและตัวตน",
+        "intro": "ประสบการณ์ อัตลักษณ์ ประสาทวิทยา และแนวคิดเรื่องตัวตนทางปรัชญาหรือพุทธ"
+      },
+      "ms": {
+        "label": "Kesedaran dan diri",
+        "intro": "Pengalaman, identiti, neurosains dan pandangan falsafah atau Buddha tentang diri."
+      },
+      "ru": {
+        "label": "Сознание и «я»",
+        "intro": "Опыт, идентичность, нейронаука и философские или буддийские представления о себе."
+      },
+      "mr": {
+        "label": "चेतना आणि स्व",
+        "intro": "अनुभव, ओळख, मेंदूविज्ञान आणि स्वविषयी तात्त्विक किंवा बौद्ध विचार."
+      },
+      "fa": {
+        "label": "آگاهی و خود",
+        "intro": "تجربه، هویت، علوم اعصاب و دیدگاه فلسفی یا بودایی دربارهٔ خود."
+      }
+    }
+  }
+}
