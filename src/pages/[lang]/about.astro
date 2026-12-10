@@ -2,6 +2,7 @@
 import Layout from "../../layouts/Layout.astro";
 import { languages, ui, aboutCopy, localePath, type Lang } from "../../i18n";
 import { AUTHOR } from "../../site";
+import { ownerEntity, seoCopy } from "../../lib/seo";
 export function getStaticPaths() {
   return languages.map((lang) => ({ params: { lang } }));
 }
@@ -11,6 +12,15 @@ const copy = aboutCopy[lang];
 ---
 
 <Layout lang={lang} title={t.about} description={t.aboutDescription} path="about/" section="about">
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "@id": new URL(localePath(lang, "about/"), Astro.site).href,
+      url: new URL(localePath(lang, "about/"), Astro.site).href,
+      mainEntity: { ...ownerEntity(Astro.site), description: copy.lead },
+    }).replace(/</g, "\\u003c")} />
+  </Fragment>
   <article data-pagefind-body>
     <header class="page-heading">
       <p class="label" data-pagefind-ignore>{t.about} · {AUTHOR}</p>
@@ -19,7 +29,7 @@ const copy = aboutCopy[lang];
     <div class="prose">
       <p class="about-lead">{copy.lead}</p>
       <p>{copy.purpose}</p>
-      <p>{copy.translationNote}</p>
+      <p>{seoCopy[lang][1]}</p>
       <p data-pagefind-ignore>
         <a href={localePath(lang, "posts/")}>{copy.browse}</a>
         {copy.follow}{" "}

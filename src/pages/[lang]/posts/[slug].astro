@@ -12,6 +12,7 @@ import {
 } from "../../../lib/posts";
 import { ui, languageTags, localePath, tagLabel, type Lang } from "../../../i18n";
 import { AUTHOR } from "../../../site";
+import { ownerEntity, websiteEntity, relatedPosts, seoCopy } from "../../../lib/seo";
 interface Alternate {
   lang: Lang;
   href: string;
@@ -29,7 +30,9 @@ const t = ui[lang];
 const { Content, headings } = await render(post);
 const number = (await entryNumbers(lang)).get(post.id);
 const toc = headings.filter((heading) => heading.depth === 2).slice(0, 12);
-const alternates: Alternate[] = (await getPosts())
+const allPosts = await getPosts();
+const related = relatedPosts(post, allPosts);
+const alternates: Alternate[] = allPosts
   .filter((item) => item.data.translationKey === post.data.translationKey)
   .map((item) => ({ lang: item.data.lang, href: postPath(item) }));
 // Keep the inline translation hint useful and quiet; the language menu offers all 18.
@@ -39,24 +42,26 @@ const translated =
   alternates.find((item) => item.lang === preferredTranslation) ??
   alternates.find((item) => item.lang !== lang);
 const canonical = new URL(postPath(post), Astro.site).href;
+const owner = ownerEntity(Astro.site);
+const ownArticle = post.data.author === AUTHOR && post.data.authorType === "Person";
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
+  "@id": canonical + "#article",
+  url: canonical,
+  isPartOf: websiteEntity(Astro.site),
   headline: post.data.title,
   description: post.data.description,
   inLanguage: languageTags[lang],
   datePublished: post.data.pubDatetime.toISOString(),
   dateModified: (post.data.modDatetime ?? post.data.pubDatetime).toISOString(),
-  author: {
-    "@type": post.data.authorType,
-    name: post.data.author,
-    ...(post.data.author === AUTHOR
-      ? { url: new URL(localePath(lang, "about/"), Astro.site).href }
-      : {}),
-  },
-  publisher: { "@type": "Person", name: AUTHOR },
+  author: ownArticle
+    ? { ...owner, url: new URL(localePath(lang, "about/"), Astro.site).href }
+    : { "@type": post.data.authorType, name: post.data.author },
+  publisher: owner,
+  ...(post.data.tags.length ? { articleSection: post.data.tags.map((tag) => tagLabel(tag, lang)) } : {}),
   ...(post.data.sourceURL ? { isBasedOn: post.data.sourceURL } : {}),
-  mainEntityOfPage: canonical,
+  mainEntityOfPage: { "@type": "WebPage", "@id": canonical },
 };
 ---
 
@@ -98,7 +103,11 @@ const structuredData = {
             </span>
           )
         }
-        <span>{post.data.author}</span>
+        {ownArticle ? (
+          <a href={localePath(lang, "about/")} rel="author">{post.data.author}</a>
+        ) : (
+          <span>{post.data.author}</span>
+        )}
         <time datetime={post.data.pubDatetime.toISOString()}
           >{dateLabel(post.data.pubDatetime, lang)}</time
         >
@@ -148,6 +157,16 @@ const structuredData = {
     <div class="prose"><Content /></div>
   </article>
   <div class="article-mark" aria-hidden="true"><Mark /></div>
+  {related.length > 0 && (
+    <section class="related-reading" aria-labelledby="related-reading-title" data-pagefind-ignore>
+      <h2 id="related-reading-title">{seoCopy[lang][0]}</h2>
+      <ul>
+        {related.map((item) => (
+          <li><a href={postPath(item)} data-related-post>{item.data.title}</a></li>
+        ))}
+      </ul>
+    </section>
+  )}
   <div class="reader-controls" data-pagefind-ignore>
     <div class="segmented" role="group" aria-label={t.textSize}>
       <span aria-hidden="true">{t.textSize}</span>

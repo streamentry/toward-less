@@ -94,3 +94,7 @@ Never invent first-person memories, personal experiences, family details, spirit
 **Full translations mean full translations.** Preserve each article's substantive claims, examples, uncertainty, sources, and conclusion in all requested languages. An abridged adaptation must be labeled as such. Keep the same translationKey and globally unique slugs. AI translation is not native-speaker review; do not claim otherwise. Missing languages are tracked honestly rather than replaced with thin summaries.
 
 When the user explicitly requests publication, create and check all 18 full-language editions before committing them as published. Do not default new posts to draft mode. If any edition is incomplete or unsafe to publish, report the blocker rather than representing an abbreviated text as a full translation.
+
+## Search and AI discovery
+
+Follow [SEO and generative-search quality](SEO_GEO.md). Write a descriptive localized title and accurate unique description; keep the central answer and evidence easy to find. Preserve URL and language identity, cite exact sources, and disclose AI-assisted translations honestly. Avoid publishing search-keyword variations, invented expertise or fake freshness. Every release must pass the SEO regression gate and the existing publication checks.

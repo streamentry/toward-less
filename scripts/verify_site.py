@@ -101,7 +101,7 @@ for lang in LANGS:
 for url in sitemap_urls:
     alternates = url.findall("xhtml:link", sitemap_ns)
     for alternate in alternates:
-        if alternate.get("hreflang") not in TAG_TO_LANG:
+        if alternate.get("hreflang") not in {*TAG_TO_LANG, "x-default"}:
             errors.append(f"Invalid sitemap language alternate: {alternate.get('hreflang')}")
 for html in ROOT.rglob("*.html"):
     if "NEVER_PUBLISH_THIS" in html.read_text(encoding="utf-8"): errors.append(f"Draft/future fixture leaked: {html}")

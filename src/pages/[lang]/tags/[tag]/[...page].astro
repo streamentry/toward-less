@@ -38,6 +38,7 @@ const alternates = (
 <Layout
   lang={lang}
   title={`${tagLabel(tag, lang)}${page.currentPage > 1 ? ` · ${page.currentPage}` : ""}`}
+  description={`${tagLabel(tag, lang)} — ${t.archiveDescription} ${t.intro}${page.currentPage > 1 ? ` ${t.page} ${page.currentPage}.` : ""}`}
   path={path}
   section="posts"
   alternates={alternates}

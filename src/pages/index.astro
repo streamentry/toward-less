@@ -18,7 +18,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
     <meta name="viewport" content="width=device-width" />
     <meta name="robots" content="noindex,follow" />
     <title>Toward Less</title>
-    {links.map((link) => <link rel="alternate" hreflang={link.tag} href={link.href} />)}
+    <!-- This noindex language redirect is not a language edition of the home page. -->
     <script is:inline define:vars={{ base, languageCodes }}>
       (() => {
         const supported = new Set(languageCodes);
