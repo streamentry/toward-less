@@ -5,7 +5,7 @@ lang: en
 slug: land-tax-cannot-replace-state
 translationKey: land-tax-cannot-replace-state-2026
 pubDatetime: 2026-12-20T23:55:00+07:00
-draft: true
+draft: false
 featured: false
 tags: [life]
 ---
@@ -18,9 +18,9 @@ That can improve incentives. It is not a universal cure.
 
 ## What the tax can do
 
-Land is fixed in place. A tax on its value does not make the land disappear, and it does not directly penalize a person for working more or improving a building. The OECD describes land value taxation as a way to encourage land toward higher-value uses, while noting that evidence on its effects on urban sprawl remains limited.
+Land is fixed in place. A tax on its value does not make the land disappear, and it does not directly penalize a person for working more or improving a building. The OECD describes land value taxation as a way to encourage land toward higher-value uses. It also warns that this need not reduce sprawl or environmental pressure, and that land taxes should be paired with planning rules that protect sensitive areas.
 
-A well-designed tax could also capture some value created by the surrounding city: transport, public services, and the growth of nearby jobs. That revenue could fund local services or be returned to residents.
+A well-designed tax could capture some value created by the surrounding city: transport, public services, and the growth of nearby jobs. That revenue could fund local services or be returned to residents.
 
 ## What it cannot do
 
@@ -28,7 +28,9 @@ A well-designed tax could also capture some value created by the surrounding cit
 
 **It does not guarantee more housing.** Owners may have a stronger incentive to develop or sell, but they cannot build homes that zoning prohibits or infrastructure cannot support. Where supply is constrained, a tax can raise the cost of holding land without producing enough new homes. OECD analysis treats land taxation as one tool among several, alongside planning and housing-supply policy.
 
-**It is not proven to replace income and corporate taxes.** Property taxation is underused in many places, and better assessment could raise more revenue. But the IMF’s review of property-tax reform focuses on improving this tax base; it does not establish that land value taxation can replace the much larger revenue systems built around income, consumption, and corporate profits. Land-rich, cash-poor households also create a real design problem: a bill can be due even when the owner has little cash income.
+**It is not proven to replace income and corporate taxes.** Property taxation is underused in many places, and better assessment could raise more revenue. OECD data show property taxes made up about 6% of total tax revenue on average across member countries in 2020; that category includes more than pure land taxes. The IMF’s review of property-tax reform supports improving this base, but does not establish that land value taxation can replace the much larger revenue systems built around income, consumption, and corporate profits.
+
+There is also a fairness problem to solve: a land-rich, cash-poor household can owe a bill even when its income is low. Deferral until sale or inheritance can protect people from being forced out, but it reduces revenue now and requires clear rules.
 
 ## A more credible reform
 
@@ -40,6 +42,6 @@ The test is not whether a tax sounds economically clean. It is whether governmen
 
 ## Sources
 
-- International Monetary Fund, *How to Design and Implement Property Tax Reforms*, 2024: [imf.org](https://www.elibrary.imf.org/view/journals/061/2024/006/article-A001-en.xml). This discusses property-tax design and implementation, including valuation and administration constraints.
-- OECD, *Steering Urban Development to More Sustainable Pathways*, 2018: [oecd.org](https://www.oecd.org/en/publications/rethinking-urban-sprawl_9789264189881-en/full-report/component-10.html). This describes the incentive logic of land value taxation and notes that empirical findings on urban-sprawl effects are not conclusive.
-- OECD, *Housing Taxation in OECD Countries*, 2022: [oecd.org](https://www.oecd.org/en/publications/housing-taxation-in-oecd-countries_03dfe007-en.html). This reviews housing-tax policy, including the role of recurrent property taxes and the importance of up-to-date assessments.
+- Martin Grote and Jean-François Wen, *How to Design and Implement Property Tax Reforms*, IMF How To Note 2024/006, 19 September 2024: [IMF](https://www.imf.org/en/publications/imf-how-to-notes/issues/2024/09/19/how-to-design-and-implement-property-tax-reforms-555103). The note covers valuation, billing, enforcement, and reform implementation; it does not evaluate replacing income or corporate taxes with a land tax.
+- OECD, *Rethinking Urban Sprawl: Moving Towards Sustainable Cities*, 2018, Chapter 5, section on land value taxes: [OECD](https://www.oecd.org/en/publications/rethinking-urban-sprawl_9789264189881-en/full-report/component-10.html). The report explains the incentive logic and implementation problems, and says a land tax alone need not prevent sprawl or environmental harm.
+- OECD, *Housing Taxation in OECD Countries*, OECD Tax Policy Studies No. 29, 21 July 2022: [OECD](https://www.oecd.org/en/publications/housing-taxation-in-oecd-countries_03dfe007-en.html). It reports that property taxes averaged around 6% of total tax revenue across OECD countries in 2020, while noting that property-tax categories include taxes beyond pure land value taxation.
