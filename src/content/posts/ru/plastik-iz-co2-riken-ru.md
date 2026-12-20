@@ -4,7 +4,7 @@ description: "Исследование в Science создало перераб�
 lang: ru
 slug: plastik-iz-co2-riken-ru
 translationKey: supramolecular-plastic-from-co2-2026
-pubDatetime: 2026-12-21T09:00:00+07:00
+pubDatetime: 2026-12-21T00:00:00+07:00
 draft: false
 featured: false
 tags: [technology]

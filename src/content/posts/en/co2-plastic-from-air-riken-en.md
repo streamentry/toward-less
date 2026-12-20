@@ -4,7 +4,7 @@ description: "A Science study makes recyclable supramolecular plastic from CO₂
 lang: en
 slug: co2-plastic-from-air-riken-en
 translationKey: supramolecular-plastic-from-co2-2026
-pubDatetime: 2026-12-21T09:00:00+07:00
+pubDatetime: 2026-12-21T00:00:00+07:00
 draft: false
 featured: false
 tags: [technology]

@@ -4,7 +4,7 @@ description: "Science 연구는 실온에서 CO₂로 재활용 가능한 초분
 lang: ko
 slug: riken-co2-supramolecular-plastic-ko
 translationKey: supramolecular-plastic-from-co2-2026
-pubDatetime: 2026-12-21T09:00:00+07:00
+pubDatetime: 2026-12-21T00:00:00+07:00
 draft: false
 featured: false
 tags: [technology]

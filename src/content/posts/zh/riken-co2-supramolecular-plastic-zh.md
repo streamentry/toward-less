@@ -4,7 +4,7 @@ description: "一项发表于《Science》的研究在室温下用二氧化碳�
 lang: zh
 slug: riken-co2-supramolecular-plastic-zh
 translationKey: supramolecular-plastic-from-co2-2026
-pubDatetime: 2026-12-21T09:00:00+07:00
+pubDatetime: 2026-12-21T00:00:00+07:00
 draft: false
 featured: false
 tags: [technology]

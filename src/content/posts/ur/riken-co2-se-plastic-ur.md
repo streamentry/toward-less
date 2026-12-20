@@ -4,7 +4,7 @@ description: "Science میں شائع تحقیق کمرے کے درجۂ حرا
 lang: ur
 slug: riken-co2-se-plastic-ur
 translationKey: supramolecular-plastic-from-co2-2026
-pubDatetime: 2026-12-21T09:00:00+07:00
+pubDatetime: 2026-12-21T00:00:00+07:00
 draft: false
 featured: false
 tags: [technology]

@@ -4,7 +4,7 @@ description: "Nghiên cứu trên Science tạo nhựa siêu phân tử có th�
 lang: vi
 slug: nhua-sieu-phan-tu-tu-co2-riken-vi
 translationKey: supramolecular-plastic-from-co2-2026
-pubDatetime: 2026-12-21T09:00:00+07:00
+pubDatetime: 2026-12-21T00:00:00+07:00
 draft: false
 featured: false
 tags: [technology]
