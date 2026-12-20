@@ -5,6 +5,12 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+    inputs:
+      indexnow_full_refresh:
+        description: "Submit the full sitemap to IndexNow for a one-time refresh"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -69,6 +75,8 @@ jobs:
   deploy:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: build
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-24.04
     permissions:
       pages: write
@@ -84,3 +92,22 @@ jobs:
       - name: Publish
         id: deployment
         uses: actions/deploy-pages@v5
+
+  indexnow:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: deploy
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Notify IndexNow after deployment
+        env:
+          SITE_URL: ${{ needs.deploy.outputs.page_url }}
+          BASE_SHA: ${{ github.event.before }}
+          HEAD_SHA: ${{ github.sha }}
+          FULL_REFRESH: ${{ inputs.indexnow_full_refresh }}
+          INDEXNOW_KEY_FILE: "a86f30abdfe06e7c32b074585c79660d.txt"
+        run: python3 scripts/submit_indexnow.py
