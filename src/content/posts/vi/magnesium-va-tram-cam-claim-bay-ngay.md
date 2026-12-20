@@ -1,6 +1,6 @@
 ---
 title: "Magnesium và trầm cảm: lời hứa “khỏi trong bảy ngày” vượt quá bằng chứng"
-description: "Báo cáo ca bệnh, một thử nghiệm mở và các tổng quan mới chưa chứng minh magnesium glycinate đảo ngược trầm cảm nặng trong bảy ngày."
+description: "Báo cáo ca bệnh, một thử nghiệm mở và các tổng quan mới chưa chứng minh magnesium glycinate giúp làm thuyên giảm trầm cảm nặng trong bảy ngày."
 lang: vi
 slug: magnesium-va-tram-cam-claim-bay-ngay
 translationKey: magnesium-depression-seven-day-claim-2026
@@ -10,7 +10,7 @@ featured: false
 tags: [health, science, life]
 ---
 
-Một bài đăng trên mạng nói rằng 125–300 mg magnesium glycinate có thể đảo ngược trầm cảm nặng trong chưa đầy một tuần. Các nghiên cứu được dẫn không chứng minh được kết quả đó.
+Một bài đăng trên mạng cho rằng 125–300 mg magnesium glycinate có thể giúp triệu chứng trầm cảm nặng thuyên giảm trong chưa đầy một tuần. Các nghiên cứu được dẫn không chứng minh được kết quả đó.
 
 ## Tuyên bố bảy ngày bắt nguồn từ đâu?
 
@@ -32,7 +32,7 @@ Tuyên bố “đa số mọi người đều thiếu” không được các ng
 
 Đừng sao chép liều trong ảnh hoặc dùng thực phẩm bổ sung thay cho chăm sóc trầm cảm. Liều bổ sung cao có thể gây tiêu chảy và triệu chứng tiêu hóa; nguy cơ tăng nếu chức năng thận suy giảm. Giới hạn trên 350 mg/ngày của Hoa Kỳ cho người lớn áp dụng cho magnesium từ thuốc và thực phẩm bổ sung, không tính từ thức ăn, và không phải liều điều trị. 
 
-**Kết luận:** Magnesium có thể phù hợp khi đã xác định thiếu hụt. Bằng chứng hiện nay không cho thấy magnesium glycinate là phương pháp điều trị trầm cảm nặng nhanh chóng và đã được chứng minh.
+**Kết luận:** Magnesium có thể phù hợp khi đã xác định thiếu hụt. Bằng chứng hiện nay chưa cho thấy magnesium glycinate là một cách điều trị nhanh, đã được chứng minh cho trầm cảm nặng.
 
 ## Nguồn
 
