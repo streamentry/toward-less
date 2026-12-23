@@ -4,7 +4,7 @@ description: "فون کے بغیر چہل قدمی حرکت کو ایسے وقت
 lang: ur
 slug: khamosh-phone-free-chal-qadmi-ur
 translationKey: quiet-walk-no-input-2026
-pubDatetime: 2026-12-24T09:00:00+07:00
+pubDatetime: 2026-12-23T23:00:00+07:00
 draft: false
 featured: false
 tags: [life, practice]

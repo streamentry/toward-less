@@ -4,7 +4,7 @@ description: "휴대전화 없이 걷는 일은 움직임과 정보가 채우지
 lang: ko
 slug: joyonghi-geotgi-hyudaejeonhwa-eobs-i-ko
 translationKey: quiet-walk-no-input-2026
-pubDatetime: 2026-12-24T09:00:00+07:00
+pubDatetime: 2026-12-23T23:00:00+07:00
 draft: false
 featured: false
 tags: [life, practice]

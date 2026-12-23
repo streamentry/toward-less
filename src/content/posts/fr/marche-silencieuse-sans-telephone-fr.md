@@ -4,7 +4,7 @@ description: "Une marche sans téléphone associe le mouvement à un moment rare
 lang: fr
 slug: marche-silencieuse-sans-telephone-fr
 translationKey: quiet-walk-no-input-2026
-pubDatetime: 2026-12-24T09:00:00+07:00
+pubDatetime: 2026-12-23T23:00:00+07:00
 draft: false
 featured: false
 tags: [life, practice]

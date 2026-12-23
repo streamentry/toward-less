@@ -4,7 +4,7 @@ description: "不带手机的散步，把身体活动和一段不被信息填满
 lang: zh
 slug: jing-xia-san-bu-mei-you-shou-ji-zh
 translationKey: quiet-walk-no-input-2026
-pubDatetime: 2026-12-24T09:00:00+07:00
+pubDatetime: 2026-12-23T23:00:00+07:00
 draft: false
 featured: false
 tags: [life, practice]

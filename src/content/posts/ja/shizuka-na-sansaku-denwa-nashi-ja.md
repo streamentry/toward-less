@@ -4,7 +4,7 @@ description: "スマートフォンを使わない散歩は、体を動かす時
 lang: ja
 slug: shizuka-na-sansaku-denwa-nashi-ja
 translationKey: quiet-walk-no-input-2026
-pubDatetime: 2026-12-24T09:00:00+07:00
+pubDatetime: 2026-12-23T23:00:00+07:00
 draft: false
 featured: false
 tags: [life, practice]

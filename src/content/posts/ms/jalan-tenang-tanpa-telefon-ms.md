@@ -4,7 +4,7 @@ description: "Berjalan tanpa telefon menggabungkan pergerakan dengan masa yang t
 lang: ms
 slug: jalan-tenang-tanpa-telefon-ms
 translationKey: quiet-walk-no-input-2026
-pubDatetime: 2026-12-24T09:00:00+07:00
+pubDatetime: 2026-12-23T23:00:00+07:00
 draft: false
 featured: false
 tags: [life, practice]

@@ -4,7 +4,7 @@ description: "ফোন ছাড়া হাঁটা শরীরচর্চ
 lang: bn
 slug: nishabde-phone-chara-hata-bn
 translationKey: quiet-walk-no-input-2026
-pubDatetime: 2026-12-24T09:00:00+07:00
+pubDatetime: 2026-12-23T23:00:00+07:00
 draft: false
 featured: false
 tags: [life, practice]
