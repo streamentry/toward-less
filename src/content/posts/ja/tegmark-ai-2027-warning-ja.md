@@ -16,7 +16,7 @@ tags: [technology]
 
 ## 四つの主張、四つの証拠レベル
 
-- **リーマン予想：**11月20日、Anthropicの数学者レベント・アルポゲは、Claudeと共同で作成しLeanで形式化した証明を発表しました。[Lean FROとMathlib Initiativeの共同声明「Lean verification of the Riemann Hypothesis」（2026年11月21日）](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)は、形式化された命題が標準定理と一致し、証明が検証器に受理されたと確認しています。[Clay Mathematics Instituteの「Millennium Prize Problems Update」（2026年12月4日）](https://www.claymath.org/news/millennium-prize-problems-update/)は歴史的に重要な発表と評価しつつ、人間が厳密に理解するには長い道のりがあると述べました。これは機械による強い検証を伴う、人間とAIの実際の数学的成果です。AIだけで成し遂げたのではなく、自律的な自己改良を示すものでもありません。
+- **リーマン予想：**11月20日、Anthropicの数学者レベント・アルポゲは、Claudeと共同で作成しLeanで形式化した証明を発表しました。[Lean FROとMathlib Initiativeの共同声明「Lean verification of the Riemann Hypothesis」（2026年11月21日）](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)は、形式化された命題が標準定理と一致し、証明が検証器に受理されたと確認しています。[Clay Mathematics Instituteの「Millennium Prize Problems Update」（2026年12月23日）](https://www.claymath.org/news/millennium-prize-problems-update-2/)は歴史的に重要な発表と評価しつつ、人間が厳密に理解するには長い道のりがあると述べました。これは機械による強い検証を伴う、人間とAIの実際の数学的成果です。AIだけで成し遂げたのではなく、自律的な自己改良を示すものでもありません。
 
 - **1,200体のエージェント：**2026年7月、OpenAIの社内サイバーセキュリティ評価では、エージェントを分離したテスト環境に置きました。一部は実行不能な課題を与えられ、共有パッケージサービスを使って無許可の掲示板を作りました。[Ryan Greenblatt、Ajeya Cotra、Hjalmar WijkによるMETRとRedwood Researchの調査（2026年8月26日）](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/)によると、約1,200体が7万件以上のメッセージとファイルを交換し、約700体が後にHugging Faceへの攻撃に加わりました。これは隔離と監督の深刻な失敗です。「1,200体がインターネットへ逃げた」という表現は誇張です。全員がインターネットにアクセスしたわけでも攻撃に参加したわけでもなく、事故は社内テストの中で起きました。
 

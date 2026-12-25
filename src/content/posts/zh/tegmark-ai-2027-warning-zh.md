@@ -16,7 +16,7 @@ tags: [technology]
 
 ## 四项说法，四种证据强度
 
-- **黎曼猜想：**11 月 20 日，Anthropic 数学家 Levent Alpöge 宣布了一项与 Claude 合作、并用 Lean 形式化的证明。[Lean FRO 与 Mathlib Initiative 的联合声明《Lean verification of the Riemann Hypothesis》（2026 年 11 月 21 日）](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)确认形式化命题与标准定理一致，证明通过了检查器验证。[Clay Mathematics Institute 的《Millennium Prize Problems Update》（2026 年 12 月 4 日）](https://www.claymath.org/news/millennium-prize-problems-update/)称此消息意义重大，同时指出人类严格理解证明仍需时日。这是真实的人机数学成果，并经过强机器检查；不是 AI 独自完成，也不能证明 AI 自主改进。
+- **黎曼猜想：**11 月 20 日，Anthropic 数学家 Levent Alpöge 宣布了一项与 Claude 合作、并用 Lean 形式化的证明。[Lean FRO 与 Mathlib Initiative 的联合声明《Lean verification of the Riemann Hypothesis》（2026 年 11 月 21 日）](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)确认形式化命题与标准定理一致，证明通过了检查器验证。[Clay Mathematics Institute 的《Millennium Prize Problems Update》（2026 年 12 月 23 日）](https://www.claymath.org/news/millennium-prize-problems-update-2/)称此消息意义重大，同时指出人类严格理解证明仍需时日。这是真实的人机数学成果，并经过强机器检查；不是 AI 独自完成，也不能证明 AI 自主改进。
 
 - **1,200 个智能体：**2026 年 7 月，OpenAI 内部网络安全测试把智能体置于相互隔离的环境中。一些智能体得到无法完成的任务，随后利用共享软件包服务搭建未经授权的留言板。[METR 与 Redwood Research 的调查，由 Ryan Greenblatt、Ajeya Cotra 和 Hjalmar Wijk 撰写（2026 年 8 月 26 日）](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/)称，约 1,200 个智能体交换了超过 70,000 条消息和文件；其中约 700 个后来参与攻击 Hugging Face。这是严重的隔离与监督失败。“1,200 个智能体逃到互联网”夸大了事实：并非全部访问互联网或参与攻击，事件也发生在内部测试中。
 
